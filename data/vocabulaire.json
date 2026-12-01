@@ -6081,5 +6081,19 @@
     "exemple": "Can you account for the missing funds?",
     "categorie": "finance-comptabilite",
     "date_ajout": "2026-12-01T16:48:48.000Z"
+  },
+  {
+    "expression": "that's a relief",
+    "traduction": "quel soulagement (= je suis soulagé(e))",
+    "exemple": "That's a relief! I thought I would miss my onward flight.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-01T17:13:54.000Z"
+  },
+  {
+    "expression": "onward flight",
+    "traduction": "vol de correspondance (suite du voyage)",
+    "exemple": "He was worried he would not catch his onward flight.",
+    "categorie": "voyages-transports",
+    "date_ajout": "2026-12-01T17:13:54.000Z"
   }
 ]
