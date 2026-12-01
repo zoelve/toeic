@@ -6011,5 +6011,33 @@
     "exemple": "Due to the increase in demand for our products, the HR manager has had to hire several employees.",
     "categorie": "finance-comptabilite",
     "date_ajout": "2026-11-06T13:53:55.000Z"
+  },
+  {
+    "expression": "sink",
+    "traduction": "évier",
+    "exemple": "The sink is filled with dishes.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-01T16:28:57.000Z"
+  },
+  {
+    "expression": "dishes",
+    "traduction": "vaisselle",
+    "exemple": "The sink is filled with dishes.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-01T16:28:57.000Z"
+  },
+  {
+    "expression": "bar",
+    "traduction": "bar, comptoir",
+    "exemple": "The bar is filled with bottles.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-01T16:28:57.000Z"
+  },
+  {
+    "expression": "bottle",
+    "traduction": "bouteille",
+    "exemple": "The bar is filled with bottles.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-01T16:28:57.000Z"
   }
 ]
