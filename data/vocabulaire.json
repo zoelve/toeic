@@ -6039,5 +6039,47 @@
     "exemple": "The bar is filled with bottles.",
     "categorie": "nom-courant",
     "date_ajout": "2026-12-01T16:28:57.000Z"
+  },
+  {
+    "expression": "odd",
+    "traduction": "bizarre, étrange",
+    "exemple": "That's odd, I saw the CEO this morning.",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-01T16:48:48.000Z"
+  },
+  {
+    "expression": "forbidden",
+    "traduction": "interdit",
+    "exemple": "Is it forbidden to wash cars?",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-01T16:48:48.000Z"
+  },
+  {
+    "expression": "to service (a car)",
+    "traduction": "faire l'entretien, réviser (une voiture)",
+    "exemple": "My car needs servicing.",
+    "categorie": "voyages-transports",
+    "date_ajout": "2026-12-01T16:48:48.000Z"
+  },
+  {
+    "expression": "after-work get-together",
+    "traduction": "sortie/pot entre collègues après le travail",
+    "exemple": "Are there any after work get-togethers?",
+    "categorie": "evenements-sociaux",
+    "date_ajout": "2026-12-01T16:48:48.000Z"
+  },
+  {
+    "expression": "I can hardly wait",
+    "traduction": "j'ai vraiment hâte (= je peux à peine attendre)",
+    "exemple": "I'm looking forward to seeing him next week. I can hardly wait.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-01T16:48:48.000Z"
+  },
+  {
+    "expression": "to account for",
+    "traduction": "expliquer, représenter, rendre compte de",
+    "exemple": "Can you account for the missing funds?",
+    "categorie": "finance-comptabilite",
+    "date_ajout": "2026-12-01T16:48:48.000Z"
   }
 ]

@@ -341,5 +341,12 @@
     "exemple": "The sale of our former offices has gone through successfully.",
     "categorie": "phrasal-verb",
     "date_ajout": "2026-11-06T13:53:55.000Z"
+  },
+  {
+    "regle": "question tags",
+    "explication": "Une \"question tag\" reprend l'auxiliaire de la phrase principale, à la forme opposée (affirmatif → négatif, négatif → affirmatif), suivi du pronom sujet. Si la phrase n'a pas d'auxiliaire (présent/passé simple), on utilise do/does/did.",
+    "exemple": "I'm looking forward to seeing him, aren't you? / The architects have the blueprints, don't they?",
+    "categorie": "grammaire-generale",
+    "date_ajout": "2026-12-01T16:48:48.000Z"
   }
 ]
