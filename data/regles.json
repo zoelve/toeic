@@ -383,5 +383,40 @@
     "exemple": "Be careful regarding expenses because the budget has almost been reached.",
     "categorie": "confusables",
     "date_ajout": "2026-12-07T12:22:29.000Z"
+  },
+  {
+    "regle": "every/each + singulier, all + pluriel",
+    "explication": "\"Every\" et \"each\" sont toujours suivis d'un nom SINGULIER, même si le sens est collectif. \"All\" est suivi d'un nom PLURIEL.",
+    "exemple": "All staff members would like to have dental benefits. (pas \"every staff members\" ni \"each staff members\")",
+    "categorie": "quantifieurs",
+    "date_ajout": "2026-12-07T13:01:12.000Z"
+  },
+  {
+    "regle": "remember/forget/regret/stop + to-V vs V-ing",
+    "explication": "Ces verbes changent de sens selon la construction : + to + infinitif = l'action n'a pas encore eu lieu (nécessité, annonce) ; + V-ing = l'action est déjà faite/passée, ou dans le cas de \"stop\", l'action qu'on arrête de faire.",
+    "exemple": "Staff members need to remember to stop smoking (interdiction à venir). / Once he had resigned, the manager regretted making this decision (action déjà faite).",
+    "categorie": "verbe-infinitif",
+    "date_ajout": "2026-12-07T13:01:12.000Z"
+  },
+  {
+    "regle": "set up / set off / set out (phrasal verbs)",
+    "explication": "\"Set up\" = établir, créer (un compte, une entreprise). \"Set off\" = partir, déclencher. \"Set out\" = se mettre en route, exposer un plan. \"Set to\" n'existe pas dans ce sens.",
+    "exemple": "Go to your bank and set up a business account.",
+    "categorie": "phrasal-verb",
+    "date_ajout": "2026-12-07T13:01:12.000Z"
+  },
+  {
+    "regle": "fee ≠ fare ≠ price",
+    "explication": "\"Fee\" = frais/honoraires pour un service (banque, avocat). \"Fare\" = prix d'un trajet (transport). \"Price\" = prix d'un bien/produit.",
+    "exemple": "Bank services charge a fee for nearly everything.",
+    "categorie": "confusables",
+    "date_ajout": "2026-12-07T13:01:12.000Z"
+  },
+  {
+    "regle": "present perfect passif (have/has been + V3)",
+    "explication": "Combine la voix passive (on ne précise pas qui fait l'action) et le present perfect (pas de moment précis, lien avec le présent). En français, \"a été X\" peut correspondre soit à \"was X\" (moment précis) soit à \"has been X\" (pas de moment précis) — il faut regarder les indices temporels.",
+    "exemple": "New internet platforms have been created to help candidates.",
+    "categorie": "temps-verbaux",
+    "date_ajout": "2026-12-07T13:01:12.000Z"
   }
 ]

@@ -6158,5 +6158,68 @@
     "exemple": "Mr. Jackson requests the full cooperation of the team.",
     "categorie": "collocation-travail",
     "date_ajout": "2026-12-07T12:22:29.000Z"
+  },
+  {
+    "expression": "on time",
+    "traduction": "à l'heure, ponctuel",
+    "exemple": "John is an ideal employee; he is always on time for work.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-07T13:01:12.000Z"
+  },
+  {
+    "expression": "to succeed in",
+    "traduction": "réussir dans, réussir à (+ nom/V-ing)",
+    "exemple": "This is a wonderful new invention, but it will be difficult to succeed in marketing.",
+    "categorie": "verbe-preposition",
+    "date_ajout": "2026-12-07T13:01:12.000Z"
+  },
+  {
+    "expression": "short-term contract",
+    "traduction": "contrat à court terme, temporaire",
+    "exemple": "Sheila has got a new job, but it's only a short-term contract.",
+    "categorie": "ressources-humaines",
+    "date_ajout": "2026-12-07T13:01:12.000Z"
+  },
+  {
+    "expression": "to come to (a place)",
+    "traduction": "venir à, arriver à (un endroit)",
+    "exemple": "Every day Mr. Coulson comes to work at 8 a.m. sharp.",
+    "categorie": "verbe-preposition",
+    "date_ajout": "2026-12-07T13:01:12.000Z"
+  },
+  {
+    "expression": "to be sued for",
+    "traduction": "être poursuivi en justice pour",
+    "exemple": "This company's products have made many people ill! They could be sued for damages.",
+    "categorie": "juridique-contrats",
+    "date_ajout": "2026-12-07T13:01:12.000Z"
+  },
+  {
+    "expression": "fee",
+    "traduction": "frais, honoraires",
+    "exemple": "Bank services are no longer free. They charge a fee for nearly everything.",
+    "categorie": "finance-comptabilite",
+    "date_ajout": "2026-12-07T13:01:12.000Z"
+  },
+  {
+    "expression": "fare",
+    "traduction": "prix d'un trajet (transport)",
+    "exemple": "The bus fare has increased this year.",
+    "categorie": "voyages-transports",
+    "date_ajout": "2026-12-07T13:01:12.000Z"
+  },
+  {
+    "expression": "throughout",
+    "traduction": "tout au long de, partout dans",
+    "exemple": "The new CEO is patient throughout the process.",
+    "categorie": "preposition-courante",
+    "date_ajout": "2026-12-07T13:01:12.000Z"
+  },
+  {
+    "expression": "even so",
+    "traduction": "quand même, malgré cela",
+    "exemple": "He is understanding and patient; even so, difficult staff remain a challenge.",
+    "categorie": "connecteur-opposition",
+    "date_ajout": "2026-12-07T13:01:12.000Z"
   }
 ]
