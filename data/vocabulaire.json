@@ -6095,5 +6095,68 @@
     "exemple": "He was worried he would not catch his onward flight.",
     "categorie": "voyages-transports",
     "date_ajout": "2026-12-01T17:13:54.000Z"
+  },
+  {
+    "expression": "to embark on",
+    "traduction": "se lancer dans (un projet, une aventure)",
+    "exemple": "Global Cars is about to embark on a large exciting project very soon.",
+    "categorie": "collocation-travail",
+    "date_ajout": "2026-12-07T12:22:29.000Z"
+  },
+  {
+    "expression": "regarding",
+    "traduction": "concernant, au sujet de",
+    "exemple": "The accountant has asked the sales team to be careful regarding expenses.",
+    "categorie": "preposition-courante",
+    "date_ajout": "2026-12-07T12:22:29.000Z"
+  },
+  {
+    "expression": "to take care of",
+    "traduction": "prendre soin de, s'occuper de",
+    "exemple": "The staff would like to remind all customers that they must take care of their personal belongings.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-07T12:22:29.000Z"
+  },
+  {
+    "expression": "mechanic",
+    "traduction": "mécanicien",
+    "exemple": "Maria had the mechanic change the tires of her car.",
+    "categorie": "voyages-transports",
+    "date_ajout": "2026-12-07T12:22:29.000Z"
+  },
+  {
+    "expression": "tire",
+    "traduction": "pneu",
+    "exemple": "Maria had the mechanic change the tires of her car.",
+    "categorie": "voyages-transports",
+    "date_ajout": "2026-12-07T12:22:29.000Z"
+  },
+  {
+    "expression": "memorial service",
+    "traduction": "cérémonie commémorative",
+    "exemple": "The company will be organizing a memorial service this Tuesday at 2 p.m.",
+    "categorie": "evenements-sociaux",
+    "date_ajout": "2026-12-07T12:22:29.000Z"
+  },
+  {
+    "expression": "abrupt departure",
+    "traduction": "départ soudain, brutal",
+    "exemple": "Due to the abrupt departure of our dear colleague, Mr. Thomson, the company will be organizing a memorial service.",
+    "categorie": "ressources-humaines",
+    "date_ajout": "2026-12-07T12:22:29.000Z"
+  },
+  {
+    "expression": "to revaluate",
+    "traduction": "réévaluer",
+    "exemple": "Mr. Jackson requests the full cooperation of the team as the deal with Astro Group is being revaluated.",
+    "categorie": "finance-comptabilite",
+    "date_ajout": "2026-12-07T12:22:29.000Z"
+  },
+  {
+    "expression": "full cooperation",
+    "traduction": "pleine coopération",
+    "exemple": "Mr. Jackson requests the full cooperation of the team.",
+    "categorie": "collocation-travail",
+    "date_ajout": "2026-12-07T12:22:29.000Z"
   }
 ]

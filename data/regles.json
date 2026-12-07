@@ -348,5 +348,40 @@
     "exemple": "I'm looking forward to seeing him, aren't you? / The architects have the blueprints, don't they?",
     "categorie": "grammaire-generale",
     "date_ajout": "2026-12-01T16:48:48.000Z"
+  },
+  {
+    "regle": "causative have (have + personne + base verbale)",
+    "explication": "\"Have\" + personne + verbe à la BASE (sans \"to\") = faire faire quelque chose par quelqu'un. Pareil avec \"make\" et \"let\". À l'inverse, \"ask/tell/get/want\" exigent \"to\" + infinitif devant la personne (\"asked the mechanic TO change\").",
+    "exemple": "Maria had the mechanic change the tires of her car.",
+    "categorie": "verbe-infinitif",
+    "date_ajout": "2026-12-07T12:22:29.000Z"
+  },
+  {
+    "regle": "would + base verbale",
+    "explication": "Après \"would\", le verbe reste toujours à la base : jamais de -s (même à la 3e personne), jamais de -ing, et jamais de \"to\" juste après.",
+    "exemple": "The current sales team would like to thank you for your cooperation.",
+    "categorie": "modaux",
+    "date_ajout": "2026-12-07T12:22:29.000Z"
+  },
+  {
+    "regle": "futur continu (will be + V-ing)",
+    "explication": "Décrit une action qui sera EN TRAIN DE SE DÉROULER à un moment précis du futur — différent du futur simple (will + base) qui énonce juste un fait futur sans insister sur le déroulement.",
+    "exemple": "The company will be organizing a memorial service this Tuesday at 2 p.m.",
+    "categorie": "temps-verbaux",
+    "date_ajout": "2026-12-07T12:22:29.000Z"
+  },
+  {
+    "regle": "instead of + V-ing",
+    "explication": "\"Instead\" se construit avec la préposition \"of\" (jamais for/to/at) suivie d'un gérondif (verbe en -ing), car une préposition est toujours suivie d'un nom ou d'un -ing.",
+    "exemple": "Instead of meeting you at the hotel at your arrival, we will be meeting you at the airport.",
+    "categorie": "verbe-preposition",
+    "date_ajout": "2026-12-07T12:22:29.000Z"
+  },
+  {
+    "regle": "regarding ≠ regardless ≠ regard",
+    "explication": "\"Regarding\" (préposition) = concernant, au sujet de. \"Regardless (of)\" = sans tenir compte de, malgré. \"Regard\" (nom/verbe) = considération/considérer — ne peut pas s'utiliser seul comme préposition.",
+    "exemple": "Be careful regarding expenses because the budget has almost been reached.",
+    "categorie": "confusables",
+    "date_ajout": "2026-12-07T12:22:29.000Z"
   }
 ]
