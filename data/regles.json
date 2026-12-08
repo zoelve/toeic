@@ -35,9 +35,9 @@
     "date_ajout": "2026-10-04T09:39:48.000Z"
   },
   {
-    "regle": "suggest + that + subjonctif",
-    "explication": "Après \"suggest + that\", on emploie le mode subjonctif : le verbe reste à la base, sans -s à la 3e personne.",
-    "exemple": "The manager suggested that she be on time for the interview.",
+    "regle": "recommend/suggest/request/demand/insist + that + subjonctif",
+    "explication": "Après ces verbes + \"that\", on emploie le mode subjonctif : le verbe reste à la base, sans -s à la 3e personne, même pour \"to be\" (→ \"be\", pas \"is/are\").",
+    "exemple": "The manager suggested that she be on time for the interview. / The financial advisor recommends that the company diversify its investments. / The hotel manager suggests that valuables be stored in the safe.",
     "categorie": "subjonctif",
     "date_ajout": "2026-10-04T09:39:48.000Z"
   },
@@ -439,5 +439,12 @@
     "exemple": "Each day reminds me of how much I enjoy my job.",
     "categorie": "quantifieurs",
     "date_ajout": "2026-12-08T12:49:27.000Z"
+  },
+  {
+    "regle": "famille de mots (nom/verbe/adjectif/adverbe)",
+    "explication": "Beaucoup de questions testent la fonction grammaticale attendue, pas le sens. Après \"be\" ou devant un nom → adjectif. Sujet/objet → nom. Après un auxiliaire/modal ou dans une subordonnée au subjonctif → verbe. Pour modifier un verbe → adverbe.",
+    "exemple": "Looking for a position in finance isn't always easy but one has to be persistent. (adjectif, pas persistence/persist/persistently)",
+    "categorie": "grammaire-generale",
+    "date_ajout": "2026-12-08T12:51:50.000Z"
   }
 ]

@@ -6256,5 +6256,47 @@
     "exemple": "The accountant has asked me to classify the files associated to that case.",
     "categorie": "bureau-correspondance",
     "date_ajout": "2026-12-08T12:49:27.000Z"
+  },
+  {
+    "expression": "within",
+    "traduction": "au sein de, à l'intérieur de",
+    "exemple": "Videoconferencing is now a very popular tool within international businesses.",
+    "categorie": "preposition-courante",
+    "date_ajout": "2026-12-08T12:51:50.000Z"
+  },
+  {
+    "expression": "to diversify",
+    "traduction": "diversifier",
+    "exemple": "The financial advisor recommends that the company diversify its investments.",
+    "categorie": "finance-comptabilite",
+    "date_ajout": "2026-12-08T12:51:50.000Z"
+  },
+  {
+    "expression": "valuables",
+    "traduction": "objets de valeur",
+    "exemple": "The hotel manager suggests that valuables be stored in the safe.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-08T12:51:50.000Z"
+  },
+  {
+    "expression": "persistent",
+    "traduction": "persévérant, tenace",
+    "exemple": "Looking for a position in finance isn't always easy but one has to be persistent.",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-08T12:51:50.000Z"
+  },
+  {
+    "expression": "timetable",
+    "traduction": "emploi du temps, horaire",
+    "exemple": "Carl has a very reduced timetable.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-08T12:51:50.000Z"
+  },
+  {
+    "expression": "reduced",
+    "traduction": "réduit",
+    "exemple": "Carl starts at 8 a.m. and finishes at 4 p.m. He has a very reduced timetable.",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-08T12:51:50.000Z"
   }
 ]
