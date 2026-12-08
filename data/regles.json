@@ -418,5 +418,26 @@
     "exemple": "New internet platforms have been created to help candidates.",
     "categorie": "temps-verbaux",
     "date_ajout": "2026-12-07T13:01:12.000Z"
+  },
+  {
+    "regle": "what if + were / prétérit (hypothèse)",
+    "explication": "Après \"what if\" (et après \"if\" en général), le verbe \"to be\" devient \"were\" à toutes les personnes (même he/she/it) dans un registre hypothétique soutenu. Les autres verbes prennent le prétérit.",
+    "exemple": "What if the CEO were to resign? / What if all members of staff earned the same salary?",
+    "categorie": "conditionnels",
+    "date_ajout": "2026-12-08T12:49:27.000Z"
+  },
+  {
+    "regle": "want/ask/tell + personne + to-infinitif (jamais \"that\")",
+    "explication": "Le français dit \"vouloir/demander QUE\" + subjonctif, mais l'anglais n'a pas cette construction avec want/ask/tell dans ce sens : il faut toujours verbe + PERSONNE + to + infinitif, jamais de \"that\"-clause.",
+    "exemple": "The accountant has asked me to classify the files. (jamais \"asked that I classify\")",
+    "categorie": "verbe-infinitif",
+    "date_ajout": "2026-12-08T12:49:27.000Z"
+  },
+  {
+    "regle": "much comme adverbe de degré",
+    "explication": "\"Much\" n'est pas seulement un quantifieur devant un nom indénombrable : il peut aussi modifier un verbe pour exprimer l'intensité/le degré (\"à quel point\").",
+    "exemple": "Each day reminds me of how much I enjoy my job.",
+    "categorie": "quantifieurs",
+    "date_ajout": "2026-12-08T12:49:27.000Z"
   }
 ]

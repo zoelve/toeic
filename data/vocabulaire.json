@@ -6221,5 +6221,40 @@
     "exemple": "He is understanding and patient; even so, difficult staff remain a challenge.",
     "categorie": "connecteur-opposition",
     "date_ajout": "2026-12-07T13:01:12.000Z"
+  },
+  {
+    "expression": "open space",
+    "traduction": "espace ouvert, open space",
+    "exemple": "Working in an open space must be nicer than working in a closed office.",
+    "categorie": "bureau-correspondance",
+    "date_ajout": "2026-12-08T12:49:27.000Z"
+  },
+  {
+    "expression": "the week ahead",
+    "traduction": "la semaine à venir",
+    "exemple": "My boss holds a meeting every Monday to go over the different things we must do during the week ahead.",
+    "categorie": "expression-temps",
+    "date_ajout": "2026-12-08T12:49:27.000Z"
+  },
+  {
+    "expression": "janitor",
+    "traduction": "concierge, agent d'entretien",
+    "exemple": "Each day the janitor cleans the building regardless of the state of the premises.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-08T12:49:27.000Z"
+  },
+  {
+    "expression": "premises",
+    "traduction": "locaux, lieux",
+    "exemple": "Each day the janitor cleans the building regardless of the state of the premises.",
+    "categorie": "immobilier-logement",
+    "date_ajout": "2026-12-08T12:49:27.000Z"
+  },
+  {
+    "expression": "to classify",
+    "traduction": "classer, classifier",
+    "exemple": "The accountant has asked me to classify the files associated to that case.",
+    "categorie": "bureau-correspondance",
+    "date_ajout": "2026-12-08T12:49:27.000Z"
   }
 ]
