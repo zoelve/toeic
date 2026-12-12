@@ -453,5 +453,12 @@
     "exemple": "Many people think that the project will be successful.",
     "categorie": "grammaire-generale",
     "date_ajout": "2026-12-12T12:57:18.000Z"
+  },
+  {
+    "regle": "otherwise ≠ therefore ≠ moreover ≠ likewise",
+    "explication": "\"Otherwise\" = sinon (introduit une conséquence négative si l'action recommandée n'est pas faite). \"Therefore\" = donc (conclusion logique). \"Moreover\" = de plus (ajout d'information). \"Likewise\" = de même (comparaison/similitude).",
+    "exemple": "Study diligently for the exam, otherwise you might not pass the course.",
+    "categorie": "connecteurs",
+    "date_ajout": "2026-12-12T13:08:29.000Z"
   }
 ]

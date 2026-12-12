@@ -6298,5 +6298,33 @@
     "exemple": "Carl starts at 8 a.m. and finishes at 4 p.m. He has a very reduced timetable.",
     "categorie": "adjectif-courant",
     "date_ajout": "2026-12-08T12:51:50.000Z"
+  },
+  {
+    "expression": "advertising agency",
+    "traduction": "agence de publicité",
+    "exemple": "The advertising agency offers a range of creative services.",
+    "categorie": "marketing-publicite",
+    "date_ajout": "2026-12-12T13:08:29.000Z"
+  },
+  {
+    "expression": "otherwise",
+    "traduction": "sinon",
+    "exemple": "Study diligently for the exam, otherwise you might not pass the course.",
+    "categorie": "connecteur-consequence",
+    "date_ajout": "2026-12-12T13:08:29.000Z"
+  },
+  {
+    "expression": "likewise",
+    "traduction": "de même, pareillement",
+    "exemple": "She studied hard for the exam; he, likewise, revised every evening.",
+    "categorie": "connecteur-consequence",
+    "date_ajout": "2026-12-12T13:08:29.000Z"
+  },
+  {
+    "expression": "diligently",
+    "traduction": "avec assiduité, consciencieusement",
+    "exemple": "Study diligently for the exam, otherwise you might not pass the course.",
+    "categorie": "adverbe-courant",
+    "date_ajout": "2026-12-12T13:08:29.000Z"
   }
 ]
