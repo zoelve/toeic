@@ -6354,5 +6354,26 @@
     "exemple": "Thanks for your cooperation during this conference.",
     "categorie": "expression-figee",
     "date_ajout": "2026-12-12T13:24:56.000Z"
+  },
+  {
+    "expression": "to assign",
+    "traduction": "attribuer (une tâche, une responsabilité)",
+    "exemple": "The manager assigned new tasks to the team.",
+    "categorie": "collocation-travail",
+    "date_ajout": "2026-12-12T13:40:02.000Z"
+  },
+  {
+    "expression": "to admit",
+    "traduction": "admettre, reconnaître / laisser entrer",
+    "exemple": "He admitted to making a mistake.",
+    "categorie": "verbe-courant",
+    "date_ajout": "2026-12-12T13:40:02.000Z"
+  },
+  {
+    "expression": "to assess",
+    "traduction": "évaluer, juger",
+    "exemple": "The committee will assess the candidates' qualifications.",
+    "categorie": "verbe-courant",
+    "date_ajout": "2026-12-12T13:40:02.000Z"
   }
 ]
