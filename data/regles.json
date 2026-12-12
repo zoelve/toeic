@@ -460,5 +460,12 @@
     "exemple": "Study diligently for the exam, otherwise you might not pass the course.",
     "categorie": "connecteurs",
     "date_ajout": "2026-12-12T13:08:29.000Z"
+  },
+  {
+    "regle": "make + personne + feel + adjectif",
+    "explication": "\"Make somebody feel + adjectif\" décrit l'état/l'émotion ressentie par quelqu'un. L'adjectif qui suit est souvent une expression figée (stressed out, worn out...) : il ne faut pas essayer de construire le sens avec une préposition différente (in/on/into), l'expression se prend en bloc.",
+    "exemple": "Talking to my boss on the phone always makes me feel stressed out.",
+    "categorie": "expressions-figees",
+    "date_ajout": "2026-12-12T13:14:27.000Z"
   }
 ]
