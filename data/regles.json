@@ -474,5 +474,12 @@
     "exemple": "She got her raise thanks to her work on the project. / Thanks for your cooperation.",
     "categorie": "confusables",
     "date_ajout": "2026-12-12T13:24:56.000Z"
+  },
+  {
+    "regle": "open (adjectif d'état) ≠ opened (participe passé d'action)",
+    "explication": "\"Open\" est un adjectif irrégulier (même forme que la base verbale) qui décrit un ÉTAT durable (être ouvert/accessible). \"Opened\" est le participe passé qui décrit l'ACTION d'ouvrir (passif ou present perfect). Après \"is/are/was\" pour décrire des horaires d'ouverture, c'est l'adjectif \"open\" qu'il faut, pas \"opened\".",
+    "exemple": "The company restaurant is open from 11 a.m. to 3 p.m. / The door was opened by the manager.",
+    "categorie": "confusables",
+    "date_ajout": "2026-12-12T13:26:23.000Z"
   }
 ]
