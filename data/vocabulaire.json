@@ -6333,5 +6333,19 @@
     "exemple": "Every day the team goes to the company restaurant to have lunch.",
     "categorie": "restauration-alimentation",
     "date_ajout": "2026-12-12T13:13:52.000Z"
+  },
+  {
+    "expression": "dental insurance",
+    "traduction": "assurance dentaire",
+    "exemple": "Dental insurance is included in the benefits that the company gives its employees.",
+    "categorie": "ressources-humaines",
+    "date_ajout": "2026-12-12T13:22:05.000Z"
+  },
+  {
+    "expression": "to include",
+    "traduction": "inclure",
+    "exemple": "Dental insurance is included in the benefits that the company gives its employees.",
+    "categorie": "verbe-courant",
+    "date_ajout": "2026-12-12T13:22:05.000Z"
   }
 ]
