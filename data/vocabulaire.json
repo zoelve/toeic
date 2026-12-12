@@ -6347,5 +6347,12 @@
     "exemple": "Dental insurance is included in the benefits that the company gives its employees.",
     "categorie": "verbe-courant",
     "date_ajout": "2026-12-12T13:22:05.000Z"
+  },
+  {
+    "expression": "thanks for",
+    "traduction": "merci pour (+ nom/V-ing)",
+    "exemple": "Thanks for your cooperation during this conference.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-12T13:24:56.000Z"
   }
 ]

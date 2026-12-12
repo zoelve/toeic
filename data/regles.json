@@ -467,5 +467,12 @@
     "exemple": "Talking to my boss on the phone always makes me feel stressed out.",
     "categorie": "expressions-figees",
     "date_ajout": "2026-12-12T13:14:27.000Z"
+  },
+  {
+    "regle": "thanks to ≠ thanks for",
+    "explication": "\"Thanks to\" introduit la CAUSE d'un résultat (souvent positif) = grâce à, en raison de. \"Thanks for\" exprime la GRATITUDE pour quelque chose de précis = merci pour. \"Thanks to\" n'est pas une formule de politesse pour remercier directement quelqu'un.",
+    "exemple": "She got her raise thanks to her work on the project. / Thanks for your cooperation.",
+    "categorie": "confusables",
+    "date_ajout": "2026-12-12T13:24:56.000Z"
   }
 ]
