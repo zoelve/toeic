@@ -446,5 +446,12 @@
     "exemple": "Looking for a position in finance isn't always easy but one has to be persistent. (adjectif, pas persistence/persist/persistently)",
     "categorie": "grammaire-generale",
     "date_ajout": "2026-12-08T12:51:50.000Z"
+  },
+  {
+    "regle": "people = toujours pluriel",
+    "explication": "\"People\" (gens/personnes) est le pluriel irrégulier de \"person\" et s'accorde toujours avec un verbe au pluriel, sans -s. À ne pas confondre avec \"a people\" (un peuple, une nation), qui lui est singulier et a un pluriel régulier \"peoples\".",
+    "exemple": "Many people think that the project will be successful.",
+    "categorie": "grammaire-generale",
+    "date_ajout": "2026-12-12T12:57:18.000Z"
   }
 ]
