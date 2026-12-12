@@ -6326,5 +6326,12 @@
     "exemple": "Study diligently for the exam, otherwise you might not pass the course.",
     "categorie": "adverbe-courant",
     "date_ajout": "2026-12-12T13:08:29.000Z"
+  },
+  {
+    "expression": "to have lunch",
+    "traduction": "déjeuner (prendre le repas de midi)",
+    "exemple": "Every day the team goes to the company restaurant to have lunch.",
+    "categorie": "restauration-alimentation",
+    "date_ajout": "2026-12-12T13:13:52.000Z"
   }
 ]
