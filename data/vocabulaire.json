@@ -6417,5 +6417,12 @@
     "exemple": "You risk paying penalties on any taxes owed.",
     "categorie": "finance-comptabilite",
     "date_ajout": "2026-12-13T19:02:19.000Z"
+  },
+  {
+    "expression": "lay-offs",
+    "traduction": "licenciements (économiques, réduction d'effectif)",
+    "exemple": "The lay-offs were due to a drop-off in business.",
+    "categorie": "ressources-humaines",
+    "date_ajout": "2026-12-13T19:04:55.000Z"
   }
 ]
