@@ -6571,5 +6571,19 @@
     "exemple": "He was weary after the long journey.",
     "categorie": "adjectif-courant",
     "date_ajout": "2026-12-13T19:19:46.000Z"
+  },
+  {
+    "expression": "to strengthen",
+    "traduction": "renforcer",
+    "exemple": "Technology and AI can strengthen learning.",
+    "categorie": "verbe-courant",
+    "date_ajout": "2026-12-13T19:41:04.000Z"
+  },
+  {
+    "expression": "artificial intelligence (AI)",
+    "traduction": "intelligence artificielle (IA)",
+    "exemple": "Technology and AI can strengthen learning.",
+    "categorie": "informatique-technologie",
+    "date_ajout": "2026-12-13T19:41:04.000Z"
   }
 ]
