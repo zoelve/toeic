@@ -6375,5 +6375,47 @@
     "exemple": "The committee will assess the candidates' qualifications.",
     "categorie": "verbe-courant",
     "date_ajout": "2026-12-12T13:40:02.000Z"
+  },
+  {
+    "expression": "agenda",
+    "traduction": "ordre du jour (sujets d'une réunion)",
+    "exemple": "There are lots of items on the agenda.",
+    "categorie": "reunions-conferences",
+    "date_ajout": "2026-12-13T19:02:19.000Z"
+  },
+  {
+    "expression": "schedule",
+    "traduction": "emploi du temps, planning",
+    "exemple": "Check your schedule for tomorrow.",
+    "categorie": "bureau-correspondance",
+    "date_ajout": "2026-12-13T19:02:19.000Z"
+  },
+  {
+    "expression": "on average",
+    "traduction": "en moyenne",
+    "exemple": "On average, employees reach their peak performance level at 11 a.m. and 4 p.m.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-13T19:02:19.000Z"
+  },
+  {
+    "expression": "superior to",
+    "traduction": "supérieur à",
+    "exemple": "Their company's computers are superior to those of the competing brands.",
+    "categorie": "comparatif",
+    "date_ajout": "2026-12-13T19:02:19.000Z"
+  },
+  {
+    "expression": "tax return",
+    "traduction": "déclaration d'impôts",
+    "exemple": "You must fill out your tax return before April 15th.",
+    "categorie": "finance-comptabilite",
+    "date_ajout": "2026-12-13T19:02:19.000Z"
+  },
+  {
+    "expression": "to owe",
+    "traduction": "devoir (de l'argent)",
+    "exemple": "You risk paying penalties on any taxes owed.",
+    "categorie": "finance-comptabilite",
+    "date_ajout": "2026-12-13T19:02:19.000Z"
   }
 ]

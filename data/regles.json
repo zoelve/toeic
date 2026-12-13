@@ -481,5 +481,33 @@
     "exemple": "The company restaurant is open from 11 a.m. to 3 p.m. / The door was opened by the manager.",
     "categorie": "confusables",
     "date_ajout": "2026-12-12T13:26:23.000Z"
+  },
+  {
+    "regle": "superior/inferior/senior/junior/prior + to (jamais than)",
+    "explication": "Ces adjectifs comparatifs d'origine latine se construisent avec la préposition \"to\", jamais \"than\", contrairement aux comparatifs classiques en \"-er than\".",
+    "exemple": "Their company's computers are superior to those of the competing brands.",
+    "categorie": "comparatifs",
+    "date_ajout": "2026-12-13T19:02:19.000Z"
+  },
+  {
+    "regle": "owed (participe passé-adjectif) ≠ owing",
+    "explication": "\"Owed\" (participe passé) placé après un nom signifie \"qui est dû\" (ce qui reste à payer). \"Owing\" (gérondif) existe surtout dans l'expression figée \"owing to\" (= en raison de), pas pour qualifier une dette après un nom.",
+    "exemple": "You risk paying penalties on any taxes owed.",
+    "categorie": "confusables",
+    "date_ajout": "2026-12-13T19:02:19.000Z"
+  },
+  {
+    "regle": "its (possessif) ≠ it's (contraction)",
+    "explication": "\"Its\" = possessif (son/sa/ses, appartient à \"it\"), jamais d'apostrophe. \"It's\" = contraction de \"it is\" ou \"it has\".",
+    "exemple": "The company is trying to save on its electricity bills.",
+    "categorie": "confusables",
+    "date_ajout": "2026-12-13T19:02:19.000Z"
+  },
+  {
+    "regle": "questions indirectes : pas d'inversion sujet/auxiliaire",
+    "explication": "Après une question indirecte (Do you think...? / I wonder... / Can you tell me...), la proposition qui suit garde l'ordre normal sujet + verbe, pas l'ordre inversé des questions directes.",
+    "exemple": "Do you think it's going to crash? (pas \"is it going to crash\")",
+    "categorie": "grammaire-generale",
+    "date_ajout": "2026-12-13T19:02:19.000Z"
   }
 ]
