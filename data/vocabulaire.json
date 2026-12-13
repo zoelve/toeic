@@ -6452,5 +6452,19 @@
     "exemple": "The results will be announced in due time.",
     "categorie": "expression-figee",
     "date_ajout": "2026-12-13T19:06:08.000Z"
+  },
+  {
+    "expression": "to throw in the towel",
+    "traduction": "jeter l'éponge, abandonner",
+    "exemple": "Our company would soon throw in the towel.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-13T19:07:42.000Z"
+  },
+  {
+    "expression": "to lag behind",
+    "traduction": "être à la traîne, prendre du retard",
+    "exemple": "Our company would lag behind its competitors.",
+    "categorie": "phrasal-verb",
+    "date_ajout": "2026-12-13T19:07:42.000Z"
   }
 ]
