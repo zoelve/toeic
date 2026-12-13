@@ -6529,5 +6529,26 @@
     "exemple": "Based on the extensive data provided here, the projections should be stable.",
     "categorie": "adjectif-courant",
     "date_ajout": "2026-12-13T19:17:16.000Z"
+  },
+  {
+    "expression": "tired",
+    "traduction": "fatigué",
+    "exemple": "You have been driving for a very long time. Aren't you a little tired?",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-13T19:18:54.000Z"
+  },
+  {
+    "expression": "sleepy",
+    "traduction": "somnolent, qui a envie de dormir",
+    "exemple": "He felt sleepy after lunch.",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-13T19:18:54.000Z"
+  },
+  {
+    "expression": "drowsy",
+    "traduction": "somnolent, assoupi",
+    "exemple": "Driving for too long can make you feel drowsy.",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-13T19:18:54.000Z"
   }
 ]
