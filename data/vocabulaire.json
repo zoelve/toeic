@@ -6424,5 +6424,33 @@
     "exemple": "The lay-offs were due to a drop-off in business.",
     "categorie": "ressources-humaines",
     "date_ajout": "2026-12-13T19:04:55.000Z"
+  },
+  {
+    "expression": "nowadays",
+    "traduction": "de nos jours, à notre époque",
+    "exemple": "Nowadays, many leading experts on languages divide them into groups such as Indo-European ones.",
+    "categorie": "adverbe-courant",
+    "date_ajout": "2026-12-13T19:06:08.000Z"
+  },
+  {
+    "expression": "actual",
+    "traduction": "réel, véritable (faux-ami : ne veut pas dire \"actuel\")",
+    "exemple": "The actual cost was higher than expected.",
+    "categorie": "faux-amis",
+    "date_ajout": "2026-12-13T19:06:08.000Z"
+  },
+  {
+    "expression": "whenever",
+    "traduction": "quand, n'importe quand, chaque fois que",
+    "exemple": "Call me whenever you need help.",
+    "categorie": "connecteur-temps",
+    "date_ajout": "2026-12-13T19:06:08.000Z"
+  },
+  {
+    "expression": "in due time",
+    "traduction": "en temps voulu, au moment opportun",
+    "exemple": "The results will be announced in due time.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-13T19:06:08.000Z"
   }
 ]

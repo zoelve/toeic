@@ -509,5 +509,12 @@
     "exemple": "Do you think it's going to crash? (pas \"is it going to crash\")",
     "categorie": "grammaire-generale",
     "date_ajout": "2026-12-13T19:02:19.000Z"
+  },
+  {
+    "regle": "actual/actually = faux-amis (≠ actuel/actuellement)",
+    "explication": "\"Actual\" ne veut pas dire \"actuel\" mais \"réel, véritable\". \"Actually\" ne veut pas dire \"actuellement\" mais \"en fait, en réalité\". Pour \"actuel/actuellement\", on utilise \"current/present\" et \"currently\".",
+    "exemple": "The actual cost was higher than expected. / Nowadays, many experts divide languages into groups.",
+    "categorie": "faux-amis",
+    "date_ajout": "2026-12-13T19:06:08.000Z"
   }
 ]
