@@ -6466,5 +6466,19 @@
     "exemple": "Our company would lag behind its competitors.",
     "categorie": "phrasal-verb",
     "date_ajout": "2026-12-13T19:07:42.000Z"
+  },
+  {
+    "expression": "to get along",
+    "traduction": "bien s'entendre (avec quelqu'un)",
+    "exemple": "Jill reported Mark to human resources; they will never get along now.",
+    "categorie": "phrasal-verb",
+    "date_ajout": "2026-12-13T19:14:35.000Z"
+  },
+  {
+    "expression": "rude remarks",
+    "traduction": "remarques grossières, déplacées",
+    "exemple": "Jill reported Mark to human resources for his rude remarks.",
+    "categorie": "ressources-humaines",
+    "date_ajout": "2026-12-13T19:14:35.000Z"
   }
 ]
