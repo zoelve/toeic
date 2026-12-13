@@ -6557,5 +6557,19 @@
     "exemple": "The campaign aims to raise awareness about road safety.",
     "categorie": "nom-courant",
     "date_ajout": "2026-12-13T19:19:20.000Z"
+  },
+  {
+    "expression": "wry",
+    "traduction": "ironique, désabusé (sourire, humour)",
+    "exemple": "She gave a wry smile when she heard the news.",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-13T19:19:46.000Z"
+  },
+  {
+    "expression": "weary",
+    "traduction": "très fatigué, las (fatigue profonde)",
+    "exemple": "He was weary after the long journey.",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-13T19:19:46.000Z"
   }
 ]
