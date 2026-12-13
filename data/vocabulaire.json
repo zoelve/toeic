@@ -6480,5 +6480,40 @@
     "exemple": "Jill reported Mark to human resources for his rude remarks.",
     "categorie": "ressources-humaines",
     "date_ajout": "2026-12-13T19:14:35.000Z"
+  },
+  {
+    "expression": "likelihood",
+    "traduction": "probabilité (nom)",
+    "exemple": "There is a strong likelihood of rain tomorrow.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-13T19:16:16.000Z"
+  },
+  {
+    "expression": "probability",
+    "traduction": "probabilité (nom)",
+    "exemple": "The probability of success is high.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-13T19:16:16.000Z"
+  },
+  {
+    "expression": "unlikely",
+    "traduction": "peu probable (adjectif)",
+    "exemple": "It is not very unlikely that another curfew will be imposed.",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-13T19:16:16.000Z"
+  },
+  {
+    "expression": "university major",
+    "traduction": "filière/spécialité universitaire",
+    "exemple": "If I had chosen a different university major, I would have been a dentist.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-13T19:16:16.000Z"
+  },
+  {
+    "expression": "curfew",
+    "traduction": "couvre-feu",
+    "exemple": "Another curfew will be imposed on various countries in the near future.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-13T19:16:16.000Z"
   }
 ]
