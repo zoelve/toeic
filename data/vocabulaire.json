@@ -6550,5 +6550,12 @@
     "exemple": "Driving for too long can make you feel drowsy.",
     "categorie": "adjectif-courant",
     "date_ajout": "2026-12-13T19:18:54.000Z"
+  },
+  {
+    "expression": "awareness",
+    "traduction": "conscience, sensibilisation",
+    "exemple": "The campaign aims to raise awareness about road safety.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-13T19:19:20.000Z"
   }
 ]
