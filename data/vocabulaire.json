@@ -6515,5 +6515,19 @@
     "exemple": "Another curfew will be imposed on various countries in the near future.",
     "categorie": "nom-courant",
     "date_ajout": "2026-12-13T19:16:16.000Z"
+  },
+  {
+    "expression": "cash flow projections",
+    "traduction": "prévisions de trésorerie",
+    "exemple": "The cash flow projections for our next quarter should be rather stable.",
+    "categorie": "finance-comptabilite",
+    "date_ajout": "2026-12-13T19:17:16.000Z"
+  },
+  {
+    "expression": "extensive",
+    "traduction": "vaste, approfondi, étendu",
+    "exemple": "Based on the extensive data provided here, the projections should be stable.",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-13T19:17:16.000Z"
   }
 ]
