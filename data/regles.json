@@ -516,5 +516,12 @@
     "exemple": "The actual cost was higher than expected. / Nowadays, many experts divide languages into groups.",
     "categorie": "faux-amis",
     "date_ajout": "2026-12-13T19:06:08.000Z"
+  },
+  {
+    "regle": "outstanding = deux sens opposés selon le contexte",
+    "explication": "\"Outstanding\" signifie soit \"excellent, exceptionnel\" (an outstanding employee), soit \"en suspens, restant dû\" en finance (the outstanding balance). Le contexte (facture, paiement, dette) indique le 2e sens.",
+    "exemple": "We confirm that the outstanding balance is $1400.",
+    "categorie": "confusables",
+    "date_ajout": "2026-12-14T12:58:08.000Z"
   }
 ]

@@ -6606,5 +6606,19 @@
     "exemple": "Angel Events has been in the event organizing business for 5 years.",
     "categorie": "evenements-sociaux",
     "date_ajout": "2026-12-14T12:54:27.000Z"
+  },
+  {
+    "expression": "outstanding balance",
+    "traduction": "solde restant dû",
+    "exemple": "We confirm that the outstanding balance is $1400.",
+    "categorie": "finance-comptabilite",
+    "date_ajout": "2026-12-14T12:58:08.000Z"
+  },
+  {
+    "expression": "paid in full",
+    "traduction": "payé intégralement, en totalité",
+    "exemple": "Invoice 3089 has not been paid in full.",
+    "categorie": "finance-comptabilite",
+    "date_ajout": "2026-12-14T12:58:08.000Z"
   }
 ]
