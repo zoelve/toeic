@@ -6620,5 +6620,47 @@
     "exemple": "Invoice 3089 has not been paid in full.",
     "categorie": "finance-comptabilite",
     "date_ajout": "2026-12-14T12:58:08.000Z"
+  },
+  {
+    "expression": "a number of",
+    "traduction": "plusieurs, un certain nombre de",
+    "exemple": "I have worked as a recruitment consultant in a number of language academies.",
+    "categorie": "quantifieur",
+    "date_ajout": "2026-12-14T13:00:26.000Z"
+  },
+  {
+    "expression": "resume (CV)",
+    "traduction": "CV (curriculum vitae)",
+    "exemple": "My resume is attached.",
+    "categorie": "ressources-humaines",
+    "date_ajout": "2026-12-14T13:00:26.000Z"
+  },
+  {
+    "expression": "quarterly review",
+    "traduction": "bilan trimestriel",
+    "exemple": "Attached you will find my quarterly reviews.",
+    "categorie": "finance-comptabilite",
+    "date_ajout": "2026-12-14T13:00:26.000Z"
+  },
+  {
+    "expression": "customer satisfaction survey",
+    "traduction": "enquête de satisfaction client",
+    "exemple": "We are sending you a short customer satisfaction survey for you to complete.",
+    "categorie": "service-client",
+    "date_ajout": "2026-12-14T13:00:26.000Z"
+  },
+  {
+    "expression": "going forward",
+    "traduction": "à l'avenir, dorénavant",
+    "exemple": "The information you provide will be a great help to us going forward.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-14T13:00:26.000Z"
+  },
+  {
+    "expression": "further assistance",
+    "traduction": "aide supplémentaire",
+    "exemple": "Please contact us if we can be of any further assistance.",
+    "categorie": "service-client",
+    "date_ajout": "2026-12-14T13:00:26.000Z"
   }
 ]
