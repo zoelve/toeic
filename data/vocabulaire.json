@@ -6662,5 +6662,26 @@
     "exemple": "Please contact us if we can be of any further assistance.",
     "categorie": "service-client",
     "date_ajout": "2026-12-14T13:00:26.000Z"
+  },
+  {
+    "expression": "background",
+    "traduction": "parcours professionnel, bagage d'expérience",
+    "exemple": "I believe my background would be an advantage to the team.",
+    "categorie": "ressources-humaines",
+    "date_ajout": "2026-12-17T13:01:20.000Z"
+  },
+  {
+    "expression": "circumstance",
+    "traduction": "circonstance",
+    "exemple": "Under the circumstances, we had to postpone the meeting.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-17T13:01:20.000Z"
+  },
+  {
+    "expression": "wisdom",
+    "traduction": "sagesse",
+    "exemple": "He shared his wisdom with the younger employees.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-17T13:01:20.000Z"
   }
 ]
