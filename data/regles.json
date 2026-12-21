@@ -523,5 +523,19 @@
     "exemple": "We confirm that the outstanding balance is $1400.",
     "categorie": "confusables",
     "date_ajout": "2026-12-14T12:58:08.000Z"
+  },
+  {
+    "regle": "adjectifs en -ed (ressenti) vs -ing (cause)",
+    "explication": "L'adjectif en -ed décrit ce que RESSENT une personne. L'adjectif en -ing décrit ce qui CAUSE ce sentiment (la chose/situation elle-même). Piège fréquent : utiliser \"boring\" pour dire qu'on s'ennuie soi-même est faux.",
+    "exemple": "I am bored (je ressens l'ennui) ≠ This meeting is boring (la réunion cause l'ennui).",
+    "categorie": "confusables",
+    "date_ajout": "2026-12-21T15:12:47.000Z"
+  },
+  {
+    "regle": "news = toujours singulier",
+    "explication": "\"News\" (les nouvelles/l'actualité) se termine en -s mais est un nom INDÉNOMBRABLE singulier, comme \"advice\" ou \"information\". Il s'accorde avec un verbe au singulier.",
+    "exemple": "The news is good today. (pas \"are good\")",
+    "categorie": "grammaire-generale",
+    "date_ajout": "2026-12-21T15:12:47.000Z"
   }
 ]
