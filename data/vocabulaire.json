@@ -6690,5 +6690,19 @@
     "exemple": "The report is behind schedule.",
     "categorie": "preposition-courante",
     "date_ajout": "2026-12-21T15:09:04.000Z"
+  },
+  {
+    "expression": "idyllic",
+    "traduction": "idyllique",
+    "exemple": "The place is idyllic.",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-21T21:06:23.000Z"
+  },
+  {
+    "expression": "to pack",
+    "traduction": "faire ses bagages, emballer",
+    "exemple": "The tourists are packing their luggage.",
+    "categorie": "voyages-transports",
+    "date_ajout": "2026-12-21T21:06:23.000Z"
   }
 ]
