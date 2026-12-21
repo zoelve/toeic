@@ -6767,5 +6767,12 @@
     "exemple": "Both workers are having an argument about the project.",
     "categorie": "collocation-travail",
     "date_ajout": "2026-12-21T21:07:41.000Z"
+  },
+  {
+    "expression": "primordial",
+    "traduction": "primitif, originel (faux-ami : ne veut pas dire \"essentiel\")",
+    "exemple": "Scientists study primordial organisms.",
+    "categorie": "faux-amis",
+    "date_ajout": "2026-12-21T21:21:02.000Z"
   }
 ]
