@@ -6704,5 +6704,68 @@
     "exemple": "The tourists are packing their luggage.",
     "categorie": "voyages-transports",
     "date_ajout": "2026-12-21T21:06:23.000Z"
+  },
+  {
+    "expression": "to cross the finish line",
+    "traduction": "franchir la ligne d'arrivée",
+    "exemple": "The runners have crossed the finish line.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-21T21:07:41.000Z"
+  },
+  {
+    "expression": "race lane",
+    "traduction": "couloir de course",
+    "exemple": "The race lanes are curved.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-21T21:07:41.000Z"
+  },
+  {
+    "expression": "curved",
+    "traduction": "courbé, incurvé",
+    "exemple": "The race lanes are curved.",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-21T21:07:41.000Z"
+  },
+  {
+    "expression": "bicycle storage",
+    "traduction": "local/espace de rangement à vélos",
+    "exemple": "The bicycle storage is full.",
+    "categorie": "voyages-transports",
+    "date_ajout": "2026-12-21T21:07:41.000Z"
+  },
+  {
+    "expression": "pedestrian",
+    "traduction": "piéton",
+    "exemple": "There are no pedestrians in the street.",
+    "categorie": "voyages-transports",
+    "date_ajout": "2026-12-21T21:07:41.000Z"
+  },
+  {
+    "expression": "cycle lane",
+    "traduction": "piste cyclable",
+    "exemple": "The cyclists are riding their bikes on the cycle lane.",
+    "categorie": "voyages-transports",
+    "date_ajout": "2026-12-21T21:07:41.000Z"
+  },
+  {
+    "expression": "fully packed",
+    "traduction": "complètement rempli, bondé",
+    "exemple": "The buses are fully packed.",
+    "categorie": "voyages-transports",
+    "date_ajout": "2026-12-21T21:07:41.000Z"
+  },
+  {
+    "expression": "tablet",
+    "traduction": "tablette (appareil numérique)",
+    "exemple": "The woman is showing something to the man on the tablet.",
+    "categorie": "informatique-technologie",
+    "date_ajout": "2026-12-21T21:07:41.000Z"
+  },
+  {
+    "expression": "to have an argument",
+    "traduction": "se disputer",
+    "exemple": "Both workers are having an argument about the project.",
+    "categorie": "collocation-travail",
+    "date_ajout": "2026-12-21T21:07:41.000Z"
   }
 ]
