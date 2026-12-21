@@ -6809,5 +6809,33 @@
     "exemple": "There is an ongoing issue with the server.",
     "categorie": "adjectif-courant",
     "date_ajout": "2026-12-21T21:42:03.000Z"
+  },
+  {
+    "expression": "while (opposition)",
+    "traduction": "alors que, bien que (concession) / pendant que (simultanéité)",
+    "exemple": "While this is good hospitality, it is beginning to cost the company a substantial amount.",
+    "categorie": "connecteur-opposition",
+    "date_ajout": "2026-12-21T21:44:06.000Z"
+  },
+  {
+    "expression": "hospitality",
+    "traduction": "hospitalité, accueil",
+    "exemple": "This is good hospitality.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-21T21:44:06.000Z"
+  },
+  {
+    "expression": "company reps",
+    "traduction": "représentants de l'entreprise",
+    "exemple": "Visitors are waiting to talk to company reps.",
+    "categorie": "ressources-humaines",
+    "date_ajout": "2026-12-21T21:44:06.000Z"
+  },
+  {
+    "expression": "substantial amount",
+    "traduction": "somme importante, montant conséquent",
+    "exemple": "It is beginning to cost the company a substantial amount each month.",
+    "categorie": "finance-comptabilite",
+    "date_ajout": "2026-12-21T21:44:06.000Z"
   }
 ]

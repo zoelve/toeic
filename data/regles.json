@@ -551,5 +551,12 @@
     "exemple": "You should call your parents more often (opinion). / She ought to follow the school's policy, or she may get expelled (règle). / You had better wear your boots (avertissement).",
     "categorie": "modaux",
     "date_ajout": "2026-12-21T21:27:35.000Z"
+  },
+  {
+    "regle": "while (concession) ≠ as (pas de sens concessif)",
+    "explication": "\"While\" a deux sens : pendant que (simultanéité) ET alors que/bien que (opposition/concession). \"As\" n'a jamais ce sens concessif — il ne veut dire que comme/pendant que/car. Pour introduire une concession (reconnaître un point positif tout en apportant un \"mais\"), c'est \"while\" (ou \"whereas\"), jamais \"as\".",
+    "exemple": "While this is good hospitality, it is beginning to cost the company a substantial amount.",
+    "categorie": "connecteurs",
+    "date_ajout": "2026-12-21T21:44:06.000Z"
   }
 ]
