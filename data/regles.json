@@ -544,5 +544,12 @@
     "exemple": "It was such a difficult exam that nobody passed. / The exam was so difficult that nobody passed.",
     "categorie": "grammaire-generale",
     "date_ajout": "2026-12-21T21:14:11.000Z"
+  },
+  {
+    "regle": "should (subjectif) vs ought to (objectif) vs had better (urgent)",
+    "explication": "\"Should\" exprime une opinion subjective (ce qu'on pense être bien). \"Ought to\" exprime une vérité objective, souvent liée à des lois/règles/devoirs incontournables. \"Had better\" avertit avec une conséquence négative sous-entendue si on n'obéit pas. Piège : \"ought to\" perd son \"to\" au négatif → \"ought not\" (pas \"ought not to\").",
+    "exemple": "You should call your parents more often (opinion). / She ought to follow the school's policy, or she may get expelled (règle). / You had better wear your boots (avertissement).",
+    "categorie": "modaux",
+    "date_ajout": "2026-12-21T21:27:35.000Z"
   }
 ]
