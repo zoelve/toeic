@@ -6802,5 +6802,12 @@
     "exemple": "According to this guide book, we ought to turn on the car lights after 5 p.m.",
     "categorie": "modal-fige",
     "date_ajout": "2026-12-21T21:27:35.000Z"
+  },
+  {
+    "expression": "ongoing",
+    "traduction": "en cours, continu",
+    "exemple": "There is an ongoing issue with the server.",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-21T21:42:03.000Z"
   }
 ]
