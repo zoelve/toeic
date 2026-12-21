@@ -6774,5 +6774,26 @@
     "exemple": "Scientists study primordial organisms.",
     "categorie": "faux-amis",
     "date_ajout": "2026-12-21T21:21:02.000Z"
+  },
+  {
+    "expression": "with (cause)",
+    "traduction": "avec, à cause de (introduit une cause)",
+    "exemple": "I couldn't sleep with all the noise!",
+    "categorie": "connecteur-cause",
+    "date_ajout": "2026-12-21T21:23:56.000Z"
+  },
+  {
+    "expression": "for (cause, littéraire)",
+    "traduction": "car (très formel/littéraire, synonyme de because)",
+    "exemple": "It is said that only the princess can unlock the tablet, for she is the chosen one.",
+    "categorie": "connecteur-cause",
+    "date_ajout": "2026-12-21T21:23:56.000Z"
+  },
+  {
+    "expression": "previous engagement",
+    "traduction": "engagement antérieur, rendez-vous déjà pris",
+    "exemple": "I will be absent from the meeting as I have a previous engagement.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-21T21:23:56.000Z"
   }
 ]

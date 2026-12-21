@@ -147,9 +147,9 @@
     "date_ajout": "2026-10-04T09:45:28.000Z"
   },
   {
-    "regle": "because + proposition / because of + nom",
-    "explication": "\"Because\" est une conjonction : elle introduit une proposition complète (sujet + verbe). \"Because of\" est une préposition : elle est suivie directement d'un nom ou d'un groupe nominal, jamais d'une proposition.",
-    "exemple": "I am sorry to tell you that because the company has financial problems, we have to let you go. / The flight was cancelled because of the storm.",
+    "regle": "because/as/for/with + cause (seul \"because\" marche dans une question)",
+    "explication": "\"Because\" (+ proposition) et \"because of\" (+ nom) sont les plus courants. \"As\" (+ proposition, plus formel) et \"for\" (+ proposition, très littéraire) sont des synonymes de \"because\" mais ne s'utilisent QUE pour affirmer une cause, jamais dans une question — seul \"because\" peut introduire une cause dans une question. \"With\" (+ nom) introduit aussi une cause, à l'oral.",
+    "exemple": "Are you angry because he dumped you? (jamais \"as he dumped you?\"). / I will be absent as I have a previous engagement. / I couldn't sleep with all the noise!",
     "categorie": "connecteurs",
     "date_ajout": "2026-10-04T09:50:04.000Z"
   },
