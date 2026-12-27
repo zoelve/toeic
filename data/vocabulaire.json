@@ -7215,5 +7215,68 @@
     "exemple": "I can buy fabric and make my own things from scratch.",
     "categorie": "expression-figee",
     "date_ajout": "2026-12-27T10:38:26.000Z"
+  },
+  {
+    "expression": "throwaway mentality",
+    "traduction": "mentalité du jetable",
+    "exemple": "Stores are encouraging a throwaway mentality.",
+    "categorie": "environnement-durabilite",
+    "date_ajout": "2026-12-27T10:40:54.000Z"
+  },
+  {
+    "expression": "unsafe workplaces",
+    "traduction": "lieux de travail dangereux",
+    "exemple": "Companies offer the workers of the clothing low wages and unsafe workplaces.",
+    "categorie": "ressources-humaines",
+    "date_ajout": "2026-12-27T10:40:54.000Z"
+  },
+  {
+    "expression": "low wages",
+    "traduction": "bas salaires",
+    "exemple": "Companies offer the workers of the clothing low wages and unsafe workplaces.",
+    "categorie": "ressources-humaines",
+    "date_ajout": "2026-12-27T10:40:54.000Z"
+  },
+  {
+    "expression": "catwalk",
+    "traduction": "podium, défilé de mode",
+    "exemple": "It allows them to give consumers clothes that have very recently been shown on the catwalk.",
+    "categorie": "marketing-publicite",
+    "date_ajout": "2026-12-27T10:40:54.000Z"
+  },
+  {
+    "expression": "to say nothing of",
+    "traduction": "sans parler de, sans compter",
+    "exemple": "Say nothing of the pollution involved in making the clothing and transporting them halfway across the globe.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-27T10:40:54.000Z"
+  },
+  {
+    "expression": "worth your while",
+    "traduction": "ça vaut le coup, cela en vaut la peine",
+    "exemple": "It could be worth your while to ask yourself if it is really worth it.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-27T10:40:54.000Z"
+  },
+  {
+    "expression": "to give something a second thought",
+    "traduction": "réfléchir à deux fois, y repenser",
+    "exemple": "Given the clothing is often so cheap, most people don't give it a second thought.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-27T10:40:54.000Z"
+  },
+  {
+    "expression": "to discard",
+    "traduction": "jeter, se débarrasser de",
+    "exemple": "As soon as the trend has been replaced with the next one, the items get discarded.",
+    "categorie": "verbe-courant",
+    "date_ajout": "2026-12-27T10:40:54.000Z"
+  },
+  {
+    "expression": "small price tag",
+    "traduction": "petit prix, prix modique",
+    "exemple": "Despite fast fashion coming with a small price tag, the cost is actually enormous.",
+    "categorie": "finance-comptabilite",
+    "date_ajout": "2026-12-27T10:40:54.000Z"
   }
 ]
