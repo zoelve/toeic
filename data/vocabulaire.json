@@ -7047,5 +7047,26 @@
     "exemple": "Parents are out to save two things, even as they are shopping: time and money.",
     "categorie": "expression-figee",
     "date_ajout": "2026-12-27T10:24:22.000Z"
+  },
+  {
+    "expression": "aggressive",
+    "traduction": "agressif",
+    "exemple": "Why did the woman's dog become aggressive after being collected from a grooming appointment?",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-27T10:27:03.000Z"
+  },
+  {
+    "expression": "grooming appointment",
+    "traduction": "rendez-vous de toilettage (animal)",
+    "exemple": "The dog became aggressive after being collected from a grooming appointment.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-27T10:27:03.000Z"
+  },
+  {
+    "expression": "to collect (pick up)",
+    "traduction": "récupérer, aller chercher (quelqu'un/quelque chose)",
+    "exemple": "The dog was collected from a grooming appointment.",
+    "categorie": "verbe-courant",
+    "date_ajout": "2026-12-27T10:27:03.000Z"
   }
 ]
