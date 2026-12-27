@@ -329,9 +329,9 @@
     "date_ajout": "2026-11-06T13:53:55.000Z"
   },
   {
-    "regle": "3e conditionnel (if + had + V3, would have + V3)",
-    "explication": "Exprime une situation hypothétique dans le passé (qui ne s'est pas produite) et son résultat imaginaire, lui aussi dans le passé. Structure : if + past perfect (had + V3), ... would have + participe passé.",
-    "exemple": "If he hadn't had so many emails to answer, he would have finished writing his report.",
+    "regle": "3e conditionnel (if + had + V3, would/might/could have + V3)",
+    "explication": "Exprime une situation hypothétique dans le passé (qui ne s'est pas produite) et son résultat imaginaire, lui aussi dans le passé. Structure : if + past perfect (had + V3), ... modal + have + participe passé. Le modal varie selon le degré de certitude : \"would have\" = certitude, \"might/could have\" = possibilité incertaine.",
+    "exemple": "If he hadn't had so many emails to answer, he would have finished writing his report. / It might have been possible if you had asked me last week.",
     "categorie": "conditionnels",
     "date_ajout": "2026-11-06T13:53:55.000Z"
   },
