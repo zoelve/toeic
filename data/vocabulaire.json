@@ -7152,5 +7152,68 @@
     "exemple": "The farmer and his team were alerted by the internal alarms.",
     "categorie": "verbe-courant",
     "date_ajout": "2026-12-27T10:30:38.000Z"
+  },
+  {
+    "expression": "fast fashion",
+    "traduction": "mode éphémère, fast fashion (production textile rapide et bon marché)",
+    "exemple": "Most of the shops I bought from were all about fast fashion.",
+    "categorie": "environnement-durabilite",
+    "date_ajout": "2026-12-27T10:38:26.000Z"
+  },
+  {
+    "expression": "exploitative",
+    "traduction": "exploiteur, qui exploite",
+    "exemple": "She believes fast fashion is very exploitative.",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-27T10:38:26.000Z"
+  },
+  {
+    "expression": "to cut down drastically",
+    "traduction": "réduire drastiquement",
+    "exemple": "I've cut down drastically on the amount of plastic waste I end up with.",
+    "categorie": "environnement-durabilite",
+    "date_ajout": "2026-12-27T10:38:26.000Z"
+  },
+  {
+    "expression": "takeout",
+    "traduction": "plats à emporter",
+    "exemple": "I've started growing my own vegetables and ordering less takeout.",
+    "categorie": "restauration-alimentation",
+    "date_ajout": "2026-12-27T10:38:26.000Z"
+  },
+  {
+    "expression": "charity shop",
+    "traduction": "magasin caritatif, friperie solidaire",
+    "exemple": "I can go to charity shops, buy clothes, and alter them.",
+    "categorie": "commerce-achats",
+    "date_ajout": "2026-12-27T10:38:26.000Z"
+  },
+  {
+    "expression": "to fall apart",
+    "traduction": "tomber en morceaux, se désagréger",
+    "exemple": "The clothes are cheaply made and the quality isn't good, so they start falling apart.",
+    "categorie": "phrasal-verb",
+    "date_ajout": "2026-12-27T10:38:26.000Z"
+  },
+  {
+    "expression": "to be guilty of",
+    "traduction": "être coupable de, avoir tendance à",
+    "exemple": "I'm definitely guilty of buying into the fast fashion trend.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-27T10:38:26.000Z"
+  },
+  {
+    "expression": "to be bothered to",
+    "traduction": "se donner la peine de, prendre la peine de",
+    "exemple": "I can never be bothered to fix my clothes.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-27T10:38:26.000Z"
+  },
+  {
+    "expression": "from scratch",
+    "traduction": "à partir de zéro, de A à Z",
+    "exemple": "I can buy fabric and make my own things from scratch.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-27T10:38:26.000Z"
   }
 ]
