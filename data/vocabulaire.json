@@ -6879,5 +6879,19 @@
     "exemple": "Some well-known top officers in local regional forces are also set to leave.",
     "categorie": "ressources-humaines",
     "date_ajout": "2026-12-27T10:11:37.000Z"
+  },
+  {
+    "expression": "lesser-known",
+    "traduction": "moins connu",
+    "exemple": "The lesser-known author Thomas Jade has been awarded with an OBE.",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-27T10:12:06.000Z"
+  },
+  {
+    "expression": "extraordinary contributions",
+    "traduction": "contributions exceptionnelles",
+    "exemple": "He has been awarded with an OBE for his extraordinary contributions to research.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-27T10:12:06.000Z"
   }
 ]
