@@ -6921,5 +6921,47 @@
     "exemple": "All who readily accept or are more accommodating of the points of view of others have more fulfilling social lives.",
     "categorie": "adjectif-courant",
     "date_ajout": "2026-12-27T10:15:12.000Z"
+  },
+  {
+    "expression": "to harbour feelings",
+    "traduction": "nourrir, entretenir des sentiments (négatifs)",
+    "exemple": "People who harbour feelings of resentment, bitterness and anger become depressed and anxious.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-27T10:17:22.000Z"
+  },
+  {
+    "expression": "to hold a grudge",
+    "traduction": "garder rancune, en vouloir à quelqu'un",
+    "exemple": "Holding on to grudges is considered detrimental to health.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-27T10:17:22.000Z"
+  },
+  {
+    "expression": "resentment",
+    "traduction": "ressentiment, rancœur",
+    "exemple": "People who harbour feelings of resentment become depressed and anxious.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-27T10:17:22.000Z"
+  },
+  {
+    "expression": "detrimental to",
+    "traduction": "néfaste pour, nuisible à",
+    "exemple": "Holding on to grudges is considered detrimental to health.",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-27T10:17:22.000Z"
+  },
+  {
+    "expression": "chronic stressor",
+    "traduction": "facteur de stress chronique",
+    "exemple": "It acts as a chronic stressor for many people.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-27T10:17:22.000Z"
+  },
+  {
+    "expression": "beyond any reasonable doubt",
+    "traduction": "au-delà de tout doute raisonnable",
+    "exemple": "Several studies have proven beyond any reasonable doubt that people who forgive are happier.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-27T10:17:22.000Z"
   }
 ]
