@@ -6963,5 +6963,40 @@
     "exemple": "Several studies have proven beyond any reasonable doubt that people who forgive are happier.",
     "categorie": "expression-figee",
     "date_ajout": "2026-12-27T10:17:22.000Z"
+  },
+  {
+    "expression": "to forgive",
+    "traduction": "pardonner",
+    "exemple": "People who forgive are happier and healthier than those who do not.",
+    "categorie": "verbe-courant",
+    "date_ajout": "2026-12-27T10:17:55.000Z"
+  },
+  {
+    "expression": "forgiving",
+    "traduction": "indulgent, qui pardonne facilement",
+    "exemple": "People should learn to be more forgiving to each other.",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-27T10:17:55.000Z"
+  },
+  {
+    "expression": "ruthless",
+    "traduction": "impitoyable",
+    "exemple": "The ruthless manager showed no mercy to his staff.",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-27T10:17:55.000Z"
+  },
+  {
+    "expression": "rude",
+    "traduction": "impoli, grossier",
+    "exemple": "It was rude of him to interrupt the meeting.",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-27T10:17:55.000Z"
+  },
+  {
+    "expression": "vengeful",
+    "traduction": "vindicatif, rancunier",
+    "exemple": "She felt vengeful after being betrayed by her colleague.",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-27T10:17:55.000Z"
   }
 ]
