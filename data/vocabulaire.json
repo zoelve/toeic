@@ -7096,5 +7096,61 @@
     "exemple": "Unfortunately, this is a common practice with most stores.",
     "categorie": "expression-figee",
     "date_ajout": "2026-12-27T10:29:49.000Z"
+  },
+  {
+    "expression": "to break out",
+    "traduction": "éclater (un conflit, une guerre)",
+    "exemple": "The Potato War breaks out into smashed violent clashes.",
+    "categorie": "verbe-courant",
+    "date_ajout": "2026-12-27T10:30:38.000Z"
+  },
+  {
+    "expression": "violent clashes",
+    "traduction": "affrontements violents",
+    "exemple": "The Potato War breaks out into smashed violent clashes.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-27T10:30:38.000Z"
+  },
+  {
+    "expression": "to break in",
+    "traduction": "s'introduire par effraction",
+    "exemple": "A group of people were captured on CCTV breaking and entering a potato farm.",
+    "categorie": "juridique-contrats",
+    "date_ajout": "2026-12-27T10:30:38.000Z"
+  },
+  {
+    "expression": "camouflaged",
+    "traduction": "camouflé",
+    "exemple": "All were wearing potato sacks, probably in hope of staying camouflaged.",
+    "categorie": "adjectif-courant",
+    "date_ajout": "2026-12-27T10:30:38.000Z"
+  },
+  {
+    "expression": "to strip off",
+    "traduction": "enlever, se dévêtir",
+    "exemple": "The unknown men stripped off their outer clothing, revealing nude colour onesies.",
+    "categorie": "phrasal-verb",
+    "date_ajout": "2026-12-27T10:30:38.000Z"
+  },
+  {
+    "expression": "onesie",
+    "traduction": "combinaison (vêtement une pièce)",
+    "exemple": "The men were revealing nude colour onesies.",
+    "categorie": "nom-courant",
+    "date_ajout": "2026-12-27T10:30:38.000Z"
+  },
+  {
+    "expression": "critical condition",
+    "traduction": "état critique (hôpital)",
+    "exemple": "One man was in a critical condition in Rafferty's hospital.",
+    "categorie": "sante-medecine",
+    "date_ajout": "2026-12-27T10:30:38.000Z"
+  },
+  {
+    "expression": "to alert",
+    "traduction": "alerter",
+    "exemple": "The farmer and his team were alerted by the internal alarms.",
+    "categorie": "verbe-courant",
+    "date_ajout": "2026-12-27T10:30:38.000Z"
   }
 ]
