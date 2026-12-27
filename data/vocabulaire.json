@@ -6858,5 +6858,26 @@
     "exemple": "Please stop interrupting with irrelevant comments.",
     "categorie": "verbe-courant",
     "date_ajout": "2026-12-27T10:10:30.000Z"
+  },
+  {
+    "expression": "to be set to",
+    "traduction": "être sur le point de, être prévu pour",
+    "exemple": "Some well-known top officers are also set to leave.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-27T10:11:37.000Z"
+  },
+  {
+    "expression": "official figures",
+    "traduction": "chiffres officiels",
+    "exemple": "According to the official figures, more and more police are leaving.",
+    "categorie": "finance-comptabilite",
+    "date_ajout": "2026-12-27T10:11:37.000Z"
+  },
+  {
+    "expression": "top officer",
+    "traduction": "haut gradé, officier de haut rang",
+    "exemple": "Some well-known top officers in local regional forces are also set to leave.",
+    "categorie": "ressources-humaines",
+    "date_ajout": "2026-12-27T10:11:37.000Z"
   }
 ]
