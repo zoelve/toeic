@@ -7068,5 +7068,33 @@
     "exemple": "The dog was collected from a grooming appointment.",
     "categorie": "verbe-courant",
     "date_ajout": "2026-12-27T10:27:03.000Z"
+  },
+  {
+    "expression": "unhelpful",
+    "traduction": "peu serviable, pas utile",
+    "exemple": "You mentioned that our customer service representative was very unhelpful.",
+    "categorie": "service-client",
+    "date_ajout": "2026-12-27T10:29:49.000Z"
+  },
+  {
+    "expression": "to decommission",
+    "traduction": "retirer de la production/du service, mettre hors service",
+    "exemple": "The model you bought was decommissioned a couple of years back.",
+    "categorie": "production-industrie",
+    "date_ajout": "2026-12-27T10:29:49.000Z"
+  },
+  {
+    "expression": "under obligation to",
+    "traduction": "tenu de, dans l'obligation de",
+    "exemple": "This means we are not under any obligation to replace the item.",
+    "categorie": "juridique-contrats",
+    "date_ajout": "2026-12-27T10:29:49.000Z"
+  },
+  {
+    "expression": "common practice",
+    "traduction": "pratique courante",
+    "exemple": "Unfortunately, this is a common practice with most stores.",
+    "categorie": "expression-figee",
+    "date_ajout": "2026-12-27T10:29:49.000Z"
   }
 ]
