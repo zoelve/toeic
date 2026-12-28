@@ -24,6 +24,8 @@ const state = {
   lastMissedWords: [],
   regles: [],
   selectedRegleCat: '__all__',
+  sessionNotes: [],
+  lastSessionStats: null,
 };
 
 /* ------------------------------------------------------------------ */
@@ -433,6 +435,81 @@ function wordsForSelection() {
   return state.words.filter((w) => state.selectedCats.has(w.categorie));
 }
 
+function selectionLabel() {
+  if (state.selectedCats.has('__all__')) return 'Tout le carnet';
+  if (state.selectedCats.has('__priority__')) return 'À réviser en priorité';
+  if (state.selectedCats.has('__new__')) return 'Mots du jour';
+  const batch = [...state.selectedCats].find((s) => s.startsWith('__batch__:'));
+  if (batch) return `Lot du ${formatBatchDate(batch.slice('__batch__:'.length))}`;
+  return [...state.selectedCats].map(prettyCategory).join(', ') || 'Sélection';
+}
+
+/* ------------------------------------------------------------------ */
+/* Notes de séance                                                      */
+/* ------------------------------------------------------------------ */
+
+async function saveSessionNote() {
+  const input = document.getElementById('results-note-input');
+  const note = input.value.trim();
+  if (!note) {
+    showToast('Écris un commentaire avant d\'enregistrer.');
+    return;
+  }
+  const stats = state.lastSessionStats || {};
+  const { error } = await supabaseClient.from('session_notes').insert({
+    note,
+    score_pct: stats.pct,
+    total: stats.total,
+    correct: stats.correct,
+    categories: stats.categories,
+  });
+  if (error) {
+    showToast("Impossible d'enregistrer la note — réessaie.");
+    console.error(error);
+    return;
+  }
+  input.value = '';
+  showToast('Note enregistrée.');
+  state.sessionNotes = await loadSessionNotes();
+  renderSessionNotes();
+}
+
+async function loadSessionNotes() {
+  const { data, error } = await supabaseClient
+    .from('session_notes')
+    .select('id, created_at, note, score_pct, total, correct, categories')
+    .order('created_at', { ascending: false })
+    .limit(20);
+  if (error) {
+    // Table pas encore créée côté Supabase, ou réseau indisponible : on
+    // masque simplement le panneau plutôt que de casser le dashboard.
+    console.error(error);
+    return [];
+  }
+  return data;
+}
+
+function renderSessionNotes() {
+  const panel = document.getElementById('session-notes-panel');
+  const list = document.getElementById('session-notes-list');
+  const notes = state.sessionNotes || [];
+  panel.hidden = notes.length === 0;
+  list.innerHTML = '';
+  for (const n of notes) {
+    const row = document.createElement('div');
+    row.className = 'session-note-row';
+    const date = new Date(n.created_at).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+    row.innerHTML = `
+      <div class="session-note-meta">
+        <span>${date}${n.categories ? ' · ' + n.categories : ''}</span>
+        ${n.score_pct != null ? `<span class="session-note-score">${n.score_pct}%</span>` : ''}
+      </div>
+      <p class="session-note-text">${n.note}</p>
+    `;
+    list.appendChild(row);
+  }
+}
+
 /* ------------------------------------------------------------------ */
 /* Rendering — Règles view                                              */
 /* ------------------------------------------------------------------ */
@@ -603,6 +680,9 @@ function finishSession() {
   document.getElementById('results-no').textContent = no;
   setRing(document.getElementById('results-ring'), document.getElementById('results-score'), pct);
 
+  state.lastSessionStats = { pct, total: results.length, correct: yes, categories: selectionLabel() };
+  document.getElementById('results-note-input').value = '';
+
   state.lastMissedWords = state.session.missedWords.slice();
   const replayBtn = document.getElementById('results-replay-missed');
   replayBtn.hidden = state.lastMissedWords.length === 0;
@@ -688,6 +768,7 @@ function bindEvents() {
   document.getElementById('quiz-quit').addEventListener('click', quitQuiz);
 
   document.getElementById('results-replay-missed').addEventListener('click', startSessionWithMissedWords);
+  document.getElementById('results-note-save').addEventListener('click', saveSessionNote);
   document.getElementById('results-again').addEventListener('click', () => {
     switchView('categories');
     renderCategoriesView();
@@ -709,6 +790,8 @@ async function init() {
   bindEvents();
   await refreshDashboard();
   state.regles = await loadRegles();
+  state.sessionNotes = await loadSessionNotes();
+  renderSessionNotes();
 }
 
 init();

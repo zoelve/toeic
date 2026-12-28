@@ -130,6 +130,14 @@
         <div class="category-bars" id="category-bars"></div>
       </div>
 
+      <div class="panel session-notes-panel" id="session-notes-panel" hidden>
+        <div class="panel-head">
+          <h2>📝 Notes de séance</h2>
+          <p>tes commentaires sur les dernières révisions</p>
+        </div>
+        <div class="session-notes-list" id="session-notes-list"></div>
+      </div>
+
     </section>
 
     <!-- ===================== CATEGORIES / SETUP ===================== -->
@@ -238,6 +246,12 @@
         </div>
 
         <div class="results-new-badges" id="results-new-badges"></div>
+
+        <div class="results-note">
+          <label for="results-note-input">Un commentaire sur cette séance ?</label>
+          <textarea id="results-note-input" rows="2" placeholder="Ex: c'était vraiment dur à revoir..."></textarea>
+          <button class="cta-outline" id="results-note-save">Enregistrer la note</button>
+        </div>
 
         <div class="results-actions">
           <button class="cta-outline" id="results-replay-missed" hidden>🔁 Rejouer les mots ratés</button>
