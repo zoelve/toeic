@@ -462,6 +462,8 @@ async function saveSessionNote() {
     total: stats.total,
     correct: stats.correct,
     categories: stats.categories,
+    missed_word_ids: stats.missedWordIds || [],
+    word_ids: stats.wordIds || [],
   });
   if (error) {
     showToast("Impossible d'enregistrer la note — réessaie.");
@@ -477,7 +479,7 @@ async function saveSessionNote() {
 async function loadSessionNotes() {
   const { data, error } = await supabaseClient
     .from('session_notes')
-    .select('id, created_at, note, score_pct, total, correct, categories')
+    .select('id, created_at, note, score_pct, total, correct, categories, missed_word_ids, word_ids')
     .order('created_at', { ascending: false })
     .limit(20);
   if (error) {
@@ -499,15 +501,37 @@ function renderSessionNotes() {
     const row = document.createElement('div');
     row.className = 'session-note-row';
     const date = new Date(n.created_at).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+    const missedIds = n.missed_word_ids || [];
+    const allIds = n.word_ids || [];
+    const replayIds = missedIds.length ? missedIds : allIds;
+    const replayCount = replayIds.filter((id) => state.words.some((w) => w.id === id)).length;
+
     row.innerHTML = `
       <div class="session-note-meta">
         <span>${date}${n.categories ? ' · ' + n.categories : ''}</span>
         ${n.score_pct != null ? `<span class="session-note-score">${n.score_pct}%</span>` : ''}
       </div>
       <p class="session-note-text">${n.note}</p>
+      ${replayCount ? `<button class="session-note-replay" data-note-id="${n.id}">🔁 Revoir ${missedIds.length ? 'les mots ratés' : 'ces mots'} (${replayCount})</button>` : ''}
     `;
     list.appendChild(row);
   }
+
+  list.querySelectorAll('.session-note-replay').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const note = notes.find((n) => n.id === btn.dataset.noteId);
+      if (!note) return;
+      const missedIds = note.missed_word_ids || [];
+      const allIds = note.word_ids || [];
+      const replayIds = missedIds.length ? missedIds : allIds;
+      const words = replayIds.map((id) => state.words.find((w) => w.id === id)).filter(Boolean);
+      if (words.length === 0) {
+        showToast('Ces mots ne sont plus disponibles.');
+        return;
+      }
+      startSession(shuffle(words), `Reprise de la note du ${new Date(note.created_at).toLocaleDateString('fr-FR')}`);
+    });
+  });
 }
 
 /* ------------------------------------------------------------------ */
@@ -680,7 +704,14 @@ function finishSession() {
   document.getElementById('results-no').textContent = no;
   setRing(document.getElementById('results-ring'), document.getElementById('results-score'), pct);
 
-  state.lastSessionStats = { pct, total: results.length, correct: yes, categories: state.session.label };
+  state.lastSessionStats = {
+    pct,
+    total: results.length,
+    correct: yes,
+    categories: state.session.label,
+    missedWordIds: state.session.missedWords.map((w) => w.id),
+    wordIds: state.session.queue.map((w) => w.id),
+  };
   document.getElementById('results-note-input').value = '';
 
   state.lastMissedWords = state.session.missedWords.slice();

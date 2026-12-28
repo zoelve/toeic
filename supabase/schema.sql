@@ -84,11 +84,15 @@ create table if not exists session_notes (
   score_pct integer,
   total integer,
   correct integer,
-  categories text
+  categories text,
+  missed_word_ids jsonb,
+  word_ids jsonb
 );
 
 comment on table session_notes is 'Commentaires libres laissés par l''utilisateur après une séance de révision (ex: "c''était vraiment dur").';
 comment on column session_notes.categories is 'Résumé de la sélection de la séance (ex: noms des catégories ou "Tout le carnet").';
+comment on column session_notes.missed_word_ids is 'IDs des mots ratés pendant la séance (tableau JSON), pour pouvoir les rejouer directement depuis la note.';
+comment on column session_notes.word_ids is 'IDs de tous les mots de la séance (tableau JSON), au cas où on veuille revoir l''ensemble plutôt que seulement les mots ratés.';
 
 alter table session_notes enable row level security;
 
