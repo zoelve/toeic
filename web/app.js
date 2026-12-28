@@ -329,7 +329,7 @@ function renderNewWordsPanel() {
       <span class="batch-row-date">${formatBatchDate(batch.key)}</span>
       <span class="batch-row-count">${batch.words.length} mot${batch.words.length > 1 ? 's' : ''} →</span>
     `;
-    row.addEventListener('click', () => startSession(shuffle(batch.words)));
+    row.addEventListener('click', () => startSession(shuffle(batch.words), `Lot du ${formatBatchDate(batch.key)}`));
     historyList.appendChild(row);
   }
 }
@@ -578,17 +578,17 @@ function startQuiz() {
   }
   const lengthSel = document.getElementById('session-length').value;
   const n = lengthSel === '0' ? pool.length : Math.min(Number(lengthSel), pool.length);
-  startSession(shuffle(pool).slice(0, n));
+  startSession(shuffle(pool).slice(0, n), selectionLabel());
 }
 
 function startSessionWithMissedWords() {
   if (state.lastMissedWords.length === 0) return;
-  startSession(shuffle(state.lastMissedWords));
+  startSession(shuffle(state.lastMissedWords), 'Mots ratés (rejoués)');
 }
 
-function startSession(queue) {
+function startSession(queue, label) {
   state.badgesBeforeSession = unlockedBadgeIds(computeStats(state.words));
-  state.session = { queue, index: 0, results: [], missedWords: [] };
+  state.session = { queue, index: 0, results: [], missedWords: [], label: label || 'Sélection' };
 
   switchView('quiz');
   renderCurrentCard();
@@ -680,7 +680,7 @@ function finishSession() {
   document.getElementById('results-no').textContent = no;
   setRing(document.getElementById('results-ring'), document.getElementById('results-score'), pct);
 
-  state.lastSessionStats = { pct, total: results.length, correct: yes, categories: selectionLabel() };
+  state.lastSessionStats = { pct, total: results.length, correct: yes, categories: state.session.label };
   document.getElementById('results-note-input').value = '';
 
   state.lastMissedWords = state.session.missedWords.slice();
@@ -754,7 +754,7 @@ function bindEvents() {
   document.getElementById('cta-new-words').addEventListener('click', () => {
     const words = latestBatchWords();
     if (words.length === 0) return;
-    startSession(shuffle(words));
+    startSession(shuffle(words), 'Mots du jour');
   });
 
   document.getElementById('chip-all').addEventListener('click', () => selectSpecial('__all__'));
