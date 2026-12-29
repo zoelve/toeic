@@ -191,6 +191,7 @@ h2{ font-family: var(--serif); font-weight: 600; font-size: 20px; margin: 0; }
   justify-content: center;
 }
 .hero-sub{ color: var(--ink-soft); font-size: 15px; margin: 0 0 20px; max-width: 46ch; }
+.hero-actions{ display: flex; gap: 12px; flex-wrap: wrap; }
 
 .cta{
   align-self: flex-start;
@@ -605,6 +606,8 @@ h2{ font-family: var(--serif); font-weight: 600; font-size: 20px; margin: 0; }
   transition: transform .12s ease, box-shadow .12s ease;
 }
 .know-btn:hover{ transform: translateY(-2px); }
+.know-btn:disabled{ opacity: .4; cursor: not-allowed; transform: none; box-shadow: none; }
+.cta-outline:disabled{ opacity: .4; cursor: not-allowed; }
 .know-icon{
   width: 24px; height: 24px;
   border-radius: 50%;
@@ -797,6 +800,7 @@ h2{ font-family: var(--serif); font-weight: 600; font-size: 20px; margin: 0; }
 }
 
 /* ===================== Règles ===================== */
+#regles-random-start{ margin-bottom: 18px; }
 .regles-list{
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));

@@ -43,7 +43,10 @@
           <p class="eyebrow">Aujourd'hui</p>
           <h1 id="hero-greeting">Content de te revoir.</h1>
           <p class="hero-sub" id="hero-sub">Charge le carnet pour voir où tu en es.</p>
-          <button class="cta" id="cta-revise">Réviser maintenant →</button>
+          <div class="hero-actions">
+            <button class="cta" id="cta-revise">Réviser maintenant →</button>
+            <button class="cta-outline" id="cta-random">🎲 Révision aléatoire</button>
+          </div>
         </div>
 
         <div class="ring-card">
@@ -180,7 +183,48 @@
 
       <div class="setup-row" id="regles-filters"></div>
 
+      <button class="cta-outline" id="regles-random-start">🎲 Révision aléatoire des règles →</button>
+
       <div class="regles-list" id="regles-list"></div>
+    </section>
+
+    <!-- ===================== REGLES QUIZ (aléatoire) ===================== -->
+    <section id="view-regles-quiz" class="view">
+      <div class="quiz-head">
+        <button class="quit-btn" id="regles-quiz-quit">← Quitter</button>
+        <div class="quiz-progress-track">
+          <div class="quiz-progress-fill" id="regles-quiz-progress-fill"></div>
+        </div>
+        <span class="quiz-count" id="regles-quiz-count">1 / 20</span>
+      </div>
+
+      <div class="quiz-stage">
+        <div class="card-wrap">
+          <div class="flashcard" id="regle-flashcard">
+            <div class="flashcard-face flashcard-front">
+              <span class="regle-tag" id="regle-card-category">catégorie</span>
+              <p class="card-word" id="regle-card-front-text">règle</p>
+              <span class="flip-hint">clique pour voir l'explication</span>
+            </div>
+            <div class="flashcard-face flashcard-back">
+              <p class="card-translation" id="regle-card-back-text">explication</p>
+              <p class="card-example" id="regle-card-back-example">exemple</p>
+              <span class="flip-hint">clique pour retourner</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="quiz-actions">
+          <button class="know-btn know-no" id="regle-btn-prev">
+            <span class="know-icon">←</span>
+            Précédente
+          </button>
+          <button class="know-btn know-yes" id="regle-btn-next">
+            Suivante
+            <span class="know-icon">→</span>
+          </button>
+        </div>
+      </div>
     </section>
 
     <!-- ===================== QUIZ ===================== -->

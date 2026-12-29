@@ -588,6 +588,79 @@ function renderReglesView() {
     `;
     list.appendChild(card);
   }
+
+  const randomBtn = document.getElementById('regles-random-start');
+  randomBtn.disabled = filtered.length === 0;
+}
+
+/* ------------------------------------------------------------------ */
+/* Règles — mode révision aléatoire                                     */
+/* ------------------------------------------------------------------ */
+
+function startReglesQuiz() {
+  const pool = state.selectedRegleCat === '__all__'
+    ? state.regles
+    : state.regles.filter((r) => r.categorie === state.selectedRegleCat);
+  if (pool.length === 0) {
+    showToast('Aucune règle dans cette sélection.');
+    return;
+  }
+  state.reglesQuiz = { queue: shuffle(pool), index: 0 };
+  switchView('regles-quiz');
+  renderRegleQuizCard();
+}
+
+function renderRegleQuizCard() {
+  const { queue, index } = state.reglesQuiz;
+  const r = queue[index];
+  const flashcard = document.getElementById('regle-flashcard');
+
+  flashcard.style.transition = 'none';
+  flashcard.classList.remove('is-flipped');
+  void flashcard.offsetWidth; // force reflow
+
+  document.getElementById('regle-card-category').textContent = prettyCategory(r.categorie);
+  document.getElementById('regle-card-front-text').textContent = r.regle;
+  document.getElementById('regle-card-back-text').textContent = r.explication;
+  document.getElementById('regle-card-back-example').textContent = r.exemple || '';
+
+  document.getElementById('regles-quiz-count').textContent = `${index + 1} / ${queue.length}`;
+  document.getElementById('regles-quiz-progress-fill').style.width = `${(index / queue.length) * 100}%`;
+
+  document.getElementById('regle-btn-prev').disabled = index === 0;
+  const nextBtn = document.getElementById('regle-btn-next');
+  nextBtn.innerHTML = index + 1 >= queue.length
+    ? 'Terminer <span class="know-icon">✓</span>'
+    : 'Suivante <span class="know-icon">→</span>';
+
+  requestAnimationFrame(() => {
+    flashcard.style.transition = '';
+  });
+}
+
+function flipRegleCard() {
+  document.getElementById('regle-flashcard').classList.toggle('is-flipped');
+}
+
+function regleQuizPrev() {
+  if (state.reglesQuiz.index === 0) return;
+  state.reglesQuiz.index -= 1;
+  renderRegleQuizCard();
+}
+
+function regleQuizNext() {
+  const { queue, index } = state.reglesQuiz;
+  if (index + 1 >= queue.length) {
+    switchView('regles');
+    return;
+  }
+  state.reglesQuiz.index += 1;
+  renderRegleQuizCard();
+}
+
+function quitReglesQuiz() {
+  state.reglesQuiz = null;
+  switchView('regles');
 }
 
 /* ------------------------------------------------------------------ */
@@ -750,7 +823,7 @@ function switchView(name) {
   for (const el of document.querySelectorAll('.view')) el.classList.remove('is-active');
   document.getElementById(`view-${name}`).classList.add('is-active');
   for (const tab of document.querySelectorAll('.tab')) {
-    const active = tab.dataset.view === name || (name === 'quiz' && tab.dataset.view === 'categories') || (name === 'results' && tab.dataset.view === 'categories');
+    const active = tab.dataset.view === name || (name === 'quiz' && tab.dataset.view === 'categories') || (name === 'results' && tab.dataset.view === 'categories') || (name === 'regles-quiz' && tab.dataset.view === 'regles');
     tab.classList.toggle('is-active', active);
     tab.setAttribute('aria-selected', String(active));
   }
@@ -788,6 +861,21 @@ function bindEvents() {
     startSession(shuffle(words), 'Mots du jour');
   });
 
+  document.getElementById('cta-random').addEventListener('click', () => {
+    if (state.words.length === 0) {
+      showToast('Le carnet est vide.');
+      return;
+    }
+    const n = Math.min(20, state.words.length);
+    startSession(shuffle(state.words).slice(0, n), 'Révision aléatoire');
+  });
+
+  document.getElementById('regles-random-start').addEventListener('click', startReglesQuiz);
+  document.getElementById('regle-flashcard').addEventListener('click', flipRegleCard);
+  document.getElementById('regle-btn-prev').addEventListener('click', regleQuizPrev);
+  document.getElementById('regle-btn-next').addEventListener('click', regleQuizNext);
+  document.getElementById('regles-quiz-quit').addEventListener('click', quitReglesQuiz);
+
   document.getElementById('chip-all').addEventListener('click', () => selectSpecial('__all__'));
   document.getElementById('chip-priority').addEventListener('click', () => selectSpecial('__priority__'));
   document.getElementById('chip-new').addEventListener('click', () => selectSpecial('__new__'));
@@ -810,10 +898,15 @@ function bindEvents() {
   });
 
   document.addEventListener('keydown', (e) => {
-    if (!document.getElementById('view-quiz').classList.contains('is-active')) return;
-    if (e.code === 'Space') { e.preventDefault(); flipCard(); }
-    if (e.key === 'ArrowRight') answerCard(true);
-    if (e.key === 'ArrowLeft') answerCard(false);
+    if (document.getElementById('view-quiz').classList.contains('is-active')) {
+      if (e.code === 'Space') { e.preventDefault(); flipCard(); }
+      if (e.key === 'ArrowRight') answerCard(true);
+      if (e.key === 'ArrowLeft') answerCard(false);
+    } else if (document.getElementById('view-regles-quiz').classList.contains('is-active')) {
+      if (e.code === 'Space') { e.preventDefault(); flipRegleCard(); }
+      if (e.key === 'ArrowRight') regleQuizNext();
+      if (e.key === 'ArrowLeft') regleQuizPrev();
+    }
   });
 }
 
