@@ -1,56 +1,56 @@
 [
   {
     "expression": "because",
-    "traduction": "parce que",
+    "traduction": "parce que (+ proposition : sujet + verbe)",
     "exemple": "He was late because the train was delayed.",
     "categorie": "connecteur-cause",
     "date_ajout": null
   },
   {
     "expression": "since",
-    "traduction": "puisque, étant donné que",
+    "traduction": "puisque, étant donné que (+ proposition)",
     "exemple": "The first few months were difficult since the team wasn't familiar with the program.",
     "categorie": "connecteur-cause",
     "date_ajout": null
   },
   {
     "expression": "as",
-    "traduction": "comme, car",
+    "traduction": "comme, car (+ proposition)",
     "exemple": "As it was raining, they cancelled the picnic.",
     "categorie": "connecteur-cause",
     "date_ajout": null
   },
   {
     "expression": "due to",
-    "traduction": "en raison de",
+    "traduction": "en raison de (+ nom, jamais une proposition)",
     "exemple": "The flight was cancelled due to bad weather.",
     "categorie": "connecteur-cause",
     "date_ajout": null
   },
   {
     "expression": "owing to",
-    "traduction": "en raison de",
+    "traduction": "en raison de (+ nom, jamais une proposition)",
     "exemple": "Owing to the strike, the office is closed.",
     "categorie": "connecteur-cause",
     "date_ajout": null
   },
   {
     "expression": "although",
-    "traduction": "bien que",
+    "traduction": "bien que (+ proposition : sujet + verbe, souvent en début de phrase)",
     "exemple": "Although the team faced difficulties, they succeeded.",
     "categorie": "connecteur-opposition",
     "date_ajout": null
   },
   {
     "expression": "though",
-    "traduction": "bien que (plus informel)",
+    "traduction": "bien que (plus informel ; + proposition, peut aussi se placer en fin de phrase)",
     "exemple": "Though he was tired, he kept working.",
     "categorie": "connecteur-opposition",
     "date_ajout": null
   },
   {
     "expression": "even though",
-    "traduction": "même si",
+    "traduction": "même si (+ proposition, insistance plus forte que \"though\")",
     "exemple": "Even though it was expensive, she bought it.",
     "categorie": "connecteur-opposition",
     "date_ajout": null
@@ -71,14 +71,14 @@
   },
   {
     "expression": "however",
-    "traduction": "cependant",
+    "traduction": "cependant (adverbe de connexion, se place entre deux propositions séparées par un point-virgule/point, jamais conjonction unique)",
     "exemple": "The plan was risky; however, it worked.",
     "categorie": "connecteur-opposition",
     "date_ajout": null
   },
   {
     "expression": "nevertheless",
-    "traduction": "néanmoins",
+    "traduction": "néanmoins (adverbe de connexion, peut se placer entre le sujet et le verbe)",
     "exemple": "It was raining; nevertheless, they went out.",
     "categorie": "connecteur-opposition",
     "date_ajout": null
@@ -218,7 +218,7 @@
   },
   {
     "expression": "therefore",
-    "traduction": "donc, par conséquent",
+    "traduction": "donc, par conséquent (adverbe de connexion, conclusion logique)",
     "exemple": "My colleague is sick; therefore, I must work extra hours.",
     "categorie": "connecteur-consequence",
     "date_ajout": null
@@ -253,7 +253,7 @@
   },
   {
     "expression": "indeed",
-    "traduction": "en effet",
+    "traduction": "en effet (adverbe de confirmation/renforcement)",
     "exemple": "The last few meetings I attended were very interesting. Indeed, I met fascinating people.",
     "categorie": "connecteur-confirmation",
     "date_ajout": null
@@ -337,14 +337,14 @@
   },
   {
     "expression": "insofar as",
-    "traduction": "dans la mesure où",
+    "traduction": "dans la mesure où (+ proposition, plus formel)",
     "exemple": "The recent months have been difficult economically; insofar as this is the case, we must advise you to try to cut back on your professional expenses.",
     "categorie": "connecteur-consequence",
     "date_ajout": null
   },
   {
     "expression": "firstly",
-    "traduction": "premièrement, d'abord",
+    "traduction": "premièrement, d'abord (connecteur d'énumération, en début de phrase)",
     "exemple": "Firstly, we need to review the budget before making any decisions.",
     "categorie": "connecteur-consequence",
     "date_ajout": null
@@ -6217,7 +6217,7 @@
   },
   {
     "expression": "even so",
-    "traduction": "quand même, malgré cela",
+    "traduction": "quand même, malgré cela (adverbe, généralement en début de phrase + virgule)",
     "exemple": "He is understanding and patient; even so, difficult staff remain a challenge.",
     "categorie": "connecteur-opposition",
     "date_ajout": "2026-12-07T13:01:12.000Z"
@@ -6308,14 +6308,14 @@
   },
   {
     "expression": "otherwise",
-    "traduction": "sinon",
+    "traduction": "sinon (+ proposition, introduit une conséquence négative)",
     "exemple": "Study diligently for the exam, otherwise you might not pass the course.",
     "categorie": "connecteur-consequence",
     "date_ajout": "2026-12-12T13:08:29.000Z"
   },
   {
     "expression": "likewise",
-    "traduction": "de même, pareillement",
+    "traduction": "de même, pareillement (adverbe de comparaison)",
     "exemple": "She studied hard for the exam; he, likewise, revised every evening.",
     "categorie": "connecteur-consequence",
     "date_ajout": "2026-12-12T13:08:29.000Z"
@@ -6441,7 +6441,7 @@
   },
   {
     "expression": "whenever",
-    "traduction": "quand, n'importe quand, chaque fois que",
+    "traduction": "quand, n'importe quand, chaque fois que (+ proposition)",
     "exemple": "Call me whenever you need help.",
     "categorie": "connecteur-temps",
     "date_ajout": "2026-12-13T19:06:08.000Z"
