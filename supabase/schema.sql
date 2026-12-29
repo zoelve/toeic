@@ -14,10 +14,12 @@ create table if not exists vocabulaire (
   fois_correct integer not null default 0,
   derniere_revision timestamptz,
   created_at timestamptz not null default now(),
-  date_ajout timestamptz
+  date_ajout timestamptz,
+  aide text
 );
 
 comment on column vocabulaire.date_ajout is 'Horodatage du lot d''ajout ("mots du jour") : les mots ajoutés ensemble partagent la même valeur ; NULL pour les mots plus anciens non concernés par cette fonctionnalité.';
+comment on column vocabulaire.aide is 'Note d''usage courte (construction, position dans la phrase) affichée en rouge sous l''exemple, séparée de la traduction pour ne pas gêner la lecture rapide.';
 
 comment on table vocabulaire is 'Vocabulaire TOEIC extrait des fiches de révision, révisé quotidiennement.';
 

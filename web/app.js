@@ -75,7 +75,7 @@ function shuffle(arr) {
 async function loadWords() {
   const { data, error } = await supabaseClient
     .from('vocabulaire')
-    .select('id, expression, traduction, exemple, categorie, fois_revu, fois_correct, derniere_revision, date_ajout')
+    .select('id, expression, traduction, exemple, categorie, fois_revu, fois_correct, derniere_revision, date_ajout, aide')
     .order('categorie', { ascending: true });
 
   if (error) {
@@ -707,6 +707,9 @@ function renderCurrentCard() {
   document.getElementById('card-front-text').textContent = word.expression;
   document.getElementById('card-back-text').textContent = word.traduction;
   document.getElementById('card-back-example').textContent = word.exemple || '';
+  const hintEl = document.getElementById('card-back-hint');
+  hintEl.textContent = word.aide || '';
+  hintEl.hidden = !word.aide;
 
   document.getElementById('quiz-count').textContent = `${index + 1} / ${queue.length}`;
   document.getElementById('quiz-progress-fill').style.width = `${(index / queue.length) * 100}%`;
